@@ -71,11 +71,11 @@ export function HeroSection() {
             {/* Direct Contact Phone Numbers before buttons */}
             <div className="flex flex-wrap items-center gap-3">
               <a
-                href="tel:+918171000130"
+                href="tel:+918171000131"
                 className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-black/45 hover:bg-[#AA8B54] text-[#F7F4EC] hover:text-white border border-white/20 hover:border-[#AA8B54] backdrop-blur-md transition-all duration-300 text-xs font-semibold tracking-wide shadow-md group hover:scale-105 active:scale-95"
               >
                 <Phone className="w-3.5 h-3.5 text-[#C6A568] group-hover:text-white transition-colors" />
-                <span>+91 81710 00130</span>
+                <span>+91 81710 00131</span>
               </a>
 
               <a

@@ -16,6 +16,9 @@ import {
   Trees,
   Landmark,
   ArrowRight,
+  Disc,
+  Wine,
+  Sparkles,
 } from "lucide-react";
 import Container from "@/components/ui/Container";
 import Button from "@/components/ui/Button";
@@ -457,6 +460,220 @@ export default function TravelDeskPage() {
                   >
                     <Phone className="w-3.5 h-3.5 text-[#AA8B54]" />
                     <span>+91 8171000114</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            {/* Card 3: DJ ON WHEELS */}
+            <div className="rounded-3xl border border-[#C6A568]/40 bg-gradient-to-b from-[#FAF8F5] via-white to-[#FAF8F5] overflow-hidden shadow-lg hover:shadow-xl hover:border-[#AA8B54] transition-all duration-300 flex flex-col justify-between group">
+              {/* Card Photo Header */}
+              <div className="relative aspect-[16/9] w-full overflow-hidden bg-neutral-900">
+                <Image
+                  src="/vintage/vintage-baraat-arrival.jpg"
+                  alt="DJ on Wheels Baraat & Celebration Fleet"
+                  fill
+                  sizes="(max-width: 1024px) 100vw, 50vw"
+                  className="object-cover group-hover:scale-105 transition-transform duration-700"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" />
+                <div className="absolute top-4 left-4">
+                  <span className="px-3.5 py-1 rounded-full bg-black/60 backdrop-blur-md border border-[#C6A568]/50 text-[#C6A568] text-[11px] font-semibold uppercase tracking-[0.2em]">
+                    HIGH-OCTANE CELEBRATION
+                  </span>
+                </div>
+                <div className="absolute bottom-3 left-4 text-white">
+                  <span className="text-xs font-mono uppercase tracking-wider text-white/90">
+                    Mobile Sound &amp; Dynamic Lighting Setup
+                  </span>
+                </div>
+              </div>
+
+              <div className="p-7 sm:p-9 space-y-6 flex-1 flex flex-col justify-between">
+                <div className="space-y-6">
+                  <div>
+                    <div className="flex items-center gap-2">
+                      <span className="p-1.5 rounded-lg bg-[#C6A568]/15 text-[#AA8B54]">
+                        <Disc className="w-4 h-4" />
+                      </span>
+                      <h3 className="font-serif text-2xl sm:text-3xl text-[#0E0D35] font-normal leading-tight">
+                        DJ ON WHEELS
+                      </h3>
+                    </div>
+                    <p className="text-xs sm:text-sm text-[#5A5A68] font-light mt-2 leading-relaxed">
+                      Elevate your Baraat processions, open-air lawns, and sundowner celebrations with a fully integrated mobile DJ truck console, stadium-grade acoustics, and synced party lighting.
+                    </p>
+                  </div>
+
+                  {/* Feature Highlights */}
+                  <div className="space-y-2.5">
+                    <span className="text-xs font-semibold uppercase tracking-widest text-[#0E0D35] block">
+                      Ceremonial Packages
+                    </span>
+                    <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+                      {[
+                        { title: "Baraat Special", desc: "Mobile procession rig & live sound arrays" },
+                        { title: "Lawn & Pool", desc: "Open-air soundstage with bass setups" },
+                        { title: "Custom Soirée", desc: "Thematic concert lighting & live DJ console" },
+                      ].map((pkg, pIdx) => (
+                        <div
+                          key={pIdx}
+                          className="p-3.5 rounded-xl bg-white border border-[#E8E8F0] shadow-2xs group-hover:border-[#C6A568]/50 transition-colors flex flex-col justify-between"
+                        >
+                          <div>
+                            <div className="flex items-center gap-1.5 text-xs font-semibold text-[#0E0D35]">
+                              <CheckCircle2 className="w-3.5 h-3.5 text-[#AA8B54] shrink-0" />
+                              <span>{pkg.title}</span>
+                            </div>
+                            <span className="text-[11px] text-[#77766D] font-light block mt-1 leading-snug">
+                              {pkg.desc}
+                            </span>
+                          </div>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+
+                  {/* Inclusions list */}
+                  <div className="p-4 rounded-xl bg-white/70 border border-[#E8E8F0] text-xs text-[#5A5A68] space-y-1.5">
+                    <div className="flex items-center gap-2">
+                      <span className="w-1.5 h-1.5 rounded-full bg-[#AA8B54]" />
+                      <span>Concert-grade line-array sound speakers & heavy bass subwoofers</span>
+                    </div>
+                    <div className="flex items-center gap-2">
+                      <span className="w-1.5 h-1.5 rounded-full bg-[#AA8B54]" />
+                      <span>Synchronized LED par cans, beam movers & atmospheric cold pyros</span>
+                    </div>
+                    <div className="flex items-center gap-2">
+                      <span className="w-1.5 h-1.5 rounded-full bg-[#AA8B54]" />
+                      <span>Dedicated sound engineer and live console operator on-site</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div className="pt-6 border-t border-[#E8E8F0] flex flex-col sm:flex-row items-center gap-3">
+                  <a
+                    href="https://wa.me/918171000114?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20DJ%20on%20Wheels%20at%20Radisson%20Blu%20Rudrapur"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="w-full sm:flex-1 inline-flex items-center justify-center gap-2 py-3.5 px-6 rounded-xl bg-[#0E0D35] hover:bg-[#AA8B54] text-white text-xs font-semibold uppercase tracking-wider transition-all shadow-sm"
+                  >
+                    <MessageCircle className="w-4 h-4 text-[#C6A568]" />
+                    <span>Reserve DJ on Wheels</span>
+                  </a>
+                  <a
+                    href="tel:+918171000114"
+                    className="w-full sm:w-auto inline-flex items-center justify-center gap-2 py-3.5 px-5 rounded-xl border border-[#E8E8F0] text-[#0E0D35] hover:border-[#AA8B54] text-xs font-medium uppercase tracking-wider transition-colors"
+                  >
+                    <Phone className="w-3.5 h-3.5 text-[#AA8B54]" />
+                    <span>Call Desk</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            {/* Card 4: BAR ON CAR */}
+            <div className="rounded-3xl border border-[#C6A568]/40 bg-gradient-to-b from-[#FAF8F5] via-white to-[#FAF8F5] overflow-hidden shadow-lg hover:shadow-xl hover:border-[#AA8B54] transition-all duration-300 flex flex-col justify-between group">
+              {/* Card Photo Header */}
+              <div className="relative aspect-[16/9] w-full overflow-hidden bg-neutral-900">
+                <Image
+                  src="/hotel-photos/k2-bar.jpg"
+                  alt="Bar on Car Bespoke Mobile Beverage Bar"
+                  fill
+                  sizes="(max-width: 1024px) 100vw, 50vw"
+                  className="object-cover group-hover:scale-105 transition-transform duration-700"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" />
+                <div className="absolute top-4 left-4">
+                  <span className="px-3.5 py-1 rounded-full bg-black/60 backdrop-blur-md border border-[#C6A568]/50 text-[#C6A568] text-[11px] font-semibold uppercase tracking-[0.2em]">
+                    LUXURY MOBILE LOUNGE
+                  </span>
+                </div>
+                <div className="absolute bottom-3 left-4 text-white">
+                  <span className="text-xs font-mono uppercase tracking-wider text-white/90">
+                    Artisanal Cocktails &amp; Chilled Beverage Stations
+                  </span>
+                </div>
+              </div>
+
+              <div className="p-7 sm:p-9 space-y-6 flex-1 flex flex-col justify-between">
+                <div className="space-y-6">
+                  <div>
+                    <div className="flex items-center gap-2">
+                      <span className="p-1.5 rounded-lg bg-[#C6A568]/15 text-[#AA8B54]">
+                        <Wine className="w-4 h-4" />
+                      </span>
+                      <h3 className="font-serif text-2xl sm:text-3xl text-[#0E0D35] font-normal leading-tight">
+                        BAR ON CAR
+                      </h3>
+                    </div>
+                    <p className="text-xs sm:text-sm text-[#5A5A68] font-light mt-2 leading-relaxed">
+                      A bespoke mobile cocktail and beverage station designed to travel alongside your wedding ceremonies, outdoor lawn cocktail nights, and VIP sundowners with professional mixologists.
+                    </p>
+                  </div>
+
+                  {/* Feature Highlights */}
+                  <div className="space-y-2.5">
+                    <span className="text-xs font-semibold uppercase tracking-widest text-[#0E0D35] block">
+                      Curated Experiences
+                    </span>
+                    <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+                      {[
+                        { title: "Baraat Cheers", desc: "On-the-go mocktails, coolers & sparkling toasts" },
+                        { title: "Sundowner Bar", desc: "Craft cocktails, botanical infusions & live bar" },
+                        { title: "Poolside Lounge", desc: "Chilled draught dispensers & custom menu" },
+                      ].map((pkg, pIdx) => (
+                        <div
+                          key={pIdx}
+                          className="p-3.5 rounded-xl bg-white border border-[#E8E8F0] shadow-2xs group-hover:border-[#C6A568]/50 transition-colors flex flex-col justify-between"
+                        >
+                          <div>
+                            <div className="flex items-center gap-1.5 text-xs font-semibold text-[#0E0D35]">
+                              <CheckCircle2 className="w-3.5 h-3.5 text-[#AA8B54] shrink-0" />
+                              <span>{pkg.title}</span>
+                            </div>
+                            <span className="text-[11px] text-[#77766D] font-light block mt-1 leading-snug">
+                              {pkg.desc}
+                            </span>
+                          </div>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+
+                  {/* Inclusions list */}
+                  <div className="p-4 rounded-xl bg-white/70 border border-[#E8E8F0] text-xs text-[#5A5A68] space-y-1.5">
+                    <div className="flex items-center gap-2">
+                      <span className="w-1.5 h-1.5 rounded-full bg-[#AA8B54]" />
+                      <span>Dedicated uniformed hotel mixologists &amp; professional cocktail flair</span>
+                    </div>
+                    <div className="flex items-center gap-2">
+                      <span className="w-1.5 h-1.5 rounded-full bg-[#AA8B54]" />
+                      <span>Customized signature cocktail menus &amp; handcrafted Himalayan mocktails</span>
+                    </div>
+                    <div className="flex items-center gap-2">
+                      <span className="w-1.5 h-1.5 rounded-full bg-[#AA8B54]" />
+                      <span>Integrated deep cooling, crystal glassware &amp; LED ambient lighting</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div className="pt-6 border-t border-[#E8E8F0] flex flex-col sm:flex-row items-center gap-3">
+                  <a
+                    href="https://wa.me/918171000114?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20Bar%20on%20Car%20at%20Radisson%20Blu%20Rudrapur"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="w-full sm:flex-1 inline-flex items-center justify-center gap-2 py-3.5 px-6 rounded-xl bg-[#0E0D35] hover:bg-[#AA8B54] text-white text-xs font-semibold uppercase tracking-wider transition-all shadow-sm"
+                  >
+                    <MessageCircle className="w-4 h-4 text-[#C6A568]" />
+                    <span>Reserve Bar on Car</span>
+                  </a>
+                  <a
+                    href="tel:+918171000114"
+                    className="w-full sm:w-auto inline-flex items-center justify-center gap-2 py-3.5 px-5 rounded-xl border border-[#E8E8F0] text-[#0E0D35] hover:border-[#AA8B54] text-xs font-medium uppercase tracking-wider transition-colors"
+                  >
+                    <Phone className="w-3.5 h-3.5 text-[#AA8B54]" />
+                    <span>Call Desk</span>
                   </a>
                 </div>
               </div>

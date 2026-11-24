@@ -180,7 +180,7 @@ export function VintageSection() {
             {/* Direct Calling Pills */}
             <div className="flex flex-wrap items-center gap-2 sm:gap-2.5">
               {[
-                { label: "+91 81710 00130", tel: "+918171000130" },
+                { label: "+91 81710 00131", tel: "+918171000131" },
                 { label: "+91 81710 00114", tel: "+918171000114" },
                 { label: "+91 81710 00116", tel: "+918171000116" },
                 { label: "+91 81710 00152", tel: "+918171000152" },
