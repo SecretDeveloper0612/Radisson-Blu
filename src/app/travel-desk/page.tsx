@@ -174,64 +174,6 @@ export default function TravelDeskPage() {
         </Container>
       </section>
 
-      {/* Services Grid */}
-      <section className="py-16 sm:py-20 border-b border-[#E8E8F0]">
-        <Container>
-          <div className="text-center max-w-2xl mx-auto mb-14 space-y-2">
-            <span className="text-xs font-semibold uppercase tracking-[0.22em] text-[#AA8B54]">
-              BESPOKE TRANSPORTATION
-            </span>
-            <h2 className="font-serif text-3xl sm:text-4xl text-[#0E0D35] font-normal">
-              Tailored Travel & Chauffeur Services
-            </h2>
-            <p className="text-sm text-[#77766D] font-light">
-              Premium air-conditioned sedans, SUVs, and luxury vans inspected daily for absolute comfort, safety, and reliability.
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-            {travelServices.map((service, idx) => {
-              const Icon = service.icon;
-              return (
-                <div
-                  key={idx}
-                  className="p-7 rounded-2xl bg-white border border-[#E8E8F0] shadow-sm hover:border-[#C6A568] hover:shadow-md transition-all duration-300 flex flex-col justify-between"
-                >
-                  <div className="space-y-4">
-                    <div className="w-12 h-12 rounded-xl bg-[#FAF8F5] border border-[#E8E8F0] text-[#AA8B54] flex items-center justify-center">
-                      <Icon className="w-6 h-6" />
-                    </div>
-                    <div>
-                      <span className="text-[10px] uppercase tracking-wider font-semibold text-[#AA8B54] block mb-1">
-                        {service.badge}
-                      </span>
-                      <h3 className="font-serif text-xl text-[#0E0D35] font-normal">
-                        {service.title}
-                      </h3>
-                    </div>
-                    <p className="text-xs sm:text-sm text-[#5A5A68] font-light leading-relaxed">
-                      {service.description}
-                    </p>
-                  </div>
-
-                  <div className="pt-5 mt-5 border-t border-[#F0EFEA]">
-                    <a
-                      href="https://wa.me/918171000114?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20Travel%20Desk%20services"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-[#AA8B54] hover:text-[#0E0D35] transition-colors"
-                    >
-                      <span>Inquire Now</span>
-                      <ArrowRight className="w-3.5 h-3.5" />
-                    </a>
-                  </div>
-                </div>
-              );
-            })}
-          </div>
-        </Container>
-      </section>
-
       {/* Vintage Car & Local Rides Section with Interactive Cards */}
       <section className="py-16 sm:py-24 bg-white border-b border-[#E8E8F0]">
         <Container>
@@ -678,6 +620,64 @@ export default function TravelDeskPage() {
                 </div>
               </div>
             </div>
+          </div>
+        </Container>
+      </section>
+
+      {/* Services Grid */}
+      <section className="py-16 sm:py-20 border-b border-[#E8E8F0]">
+        <Container>
+          <div className="text-center max-w-2xl mx-auto mb-14 space-y-2">
+            <span className="text-xs font-semibold uppercase tracking-[0.22em] text-[#AA8B54]">
+              BESPOKE TRANSPORTATION
+            </span>
+            <h2 className="font-serif text-3xl sm:text-4xl text-[#0E0D35] font-normal">
+              Tailored Travel & Chauffeur Services
+            </h2>
+            <p className="text-sm text-[#77766D] font-light">
+              Premium air-conditioned sedans, SUVs, and luxury vans inspected daily for absolute comfort, safety, and reliability.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            {travelServices.map((service, idx) => {
+              const Icon = service.icon;
+              return (
+                <div
+                  key={idx}
+                  className="p-7 rounded-2xl bg-white border border-[#E8E8F0] shadow-sm hover:border-[#C6A568] hover:shadow-md transition-all duration-300 flex flex-col justify-between"
+                >
+                  <div className="space-y-4">
+                    <div className="w-12 h-12 rounded-xl bg-[#FAF8F5] border border-[#E8E8F0] text-[#AA8B54] flex items-center justify-center">
+                      <Icon className="w-6 h-6" />
+                    </div>
+                    <div>
+                      <span className="text-[10px] uppercase tracking-wider font-semibold text-[#AA8B54] block mb-1">
+                        {service.badge}
+                      </span>
+                      <h3 className="font-serif text-xl text-[#0E0D35] font-normal">
+                        {service.title}
+                      </h3>
+                    </div>
+                    <p className="text-xs sm:text-sm text-[#5A5A68] font-light leading-relaxed">
+                      {service.description}
+                    </p>
+                  </div>
+
+                  <div className="pt-5 mt-5 border-t border-[#F0EFEA]">
+                    <a
+                      href="https://wa.me/918171000114?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20Travel%20Desk%20services"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-[#AA8B54] hover:text-[#0E0D35] transition-colors"
+                    >
+                      <span>Inquire Now</span>
+                      <ArrowRight className="w-3.5 h-3.5" />
+                    </a>
+                  </div>
+                </div>
+              );
+            })}
           </div>
         </Container>
       </section>

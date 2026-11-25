@@ -29,6 +29,7 @@ import {
 } from "@/data/venues";
 import { siteConfig } from "@/config/site";
 import AirbnbGalleryHero from "@/components/venues/AirbnbGalleryHero";
+import VenueHeroSlideshow from "@/components/venues/VenueHeroSlideshow";
 import Container from "@/components/ui/Container";
 import Button from "@/components/ui/Button";
 
@@ -101,21 +102,35 @@ export default async function VenueEventDetailPage({
     )
   ).filter(Boolean);
 
+  const heroImages =
+    currentEvent.galleryImages && currentEvent.galleryImages.length > 1
+      ? currentEvent.galleryImages
+      : [heroImage];
+
   return (
     <div className="flex flex-col min-h-screen bg-[#FAF8F5]">
       {/* Full-Width Cinematic Hero Section */}
       <section className="relative h-[65vh] min-h-[500px] max-h-[680px] w-full flex items-end overflow-hidden bg-neutral-950">
-        <Image
-          src={heroImage}
-          alt={currentEvent.name}
-          fill
-          priority
-          sizes="100vw"
-          className="object-cover object-center scale-105"
-        />
-        {/* Cinematic gradient overlays for crystal clear contrast & elegance */}
-        <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/45 to-black/30" />
-        <div className="absolute inset-0 bg-radial from-transparent via-transparent to-black/40" />
+        {heroImages.length > 1 ? (
+          <VenueHeroSlideshow
+            images={heroImages}
+            venueName={`${venue.name} ${currentEvent.name}`}
+          />
+        ) : (
+          <>
+            <Image
+              src={heroImage}
+              alt={currentEvent.name}
+              fill
+              priority
+              sizes="100vw"
+              className="object-cover object-center scale-105"
+            />
+            {/* Cinematic gradient overlays for crystal clear contrast & elegance */}
+            <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/45 to-black/30" />
+            <div className="absolute inset-0 bg-radial from-transparent via-transparent to-black/40" />
+          </>
+        )}
 
         <Container className="relative z-20 pb-12 sm:pb-16 pt-32 w-full">
           {/* Breadcrumb Navigation Pill */}

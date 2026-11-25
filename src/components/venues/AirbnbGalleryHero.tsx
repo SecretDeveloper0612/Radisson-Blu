@@ -292,6 +292,8 @@ export default function AirbnbGalleryHero({
       <VenueGalleryWindow
         isOpen={windowOpen}
         onClose={() => setWindowOpen(false)}
+        customImages={validImages}
+        customTitle={`${venueName} — ${title}`}
         initialVenueSlug={venueSlug}
       />
     </>
