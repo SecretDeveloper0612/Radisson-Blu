@@ -31,7 +31,7 @@ export default function VenuesPage() {
   return (
     <div className="flex flex-col min-h-screen bg-[#FAF8F5]">
       {/* Venues Hero */}
-      <section className="relative min-h-[58vh] flex items-center justify-center overflow-hidden bg-neutral-950">
+      <section className="relative min-h-[75vh] sm:min-h-[82vh] flex items-center justify-center overflow-hidden bg-neutral-950">
         <div className="absolute inset-0 z-0">
           <Image
             src="/RBLU PHOTOS/Sapphire/Banquet Cluster.jpg"
@@ -41,9 +41,8 @@ export default function VenuesPage() {
             sizes="100vw"
             className="object-cover scale-105 transition-transform duration-[8000ms] ease-out hover:scale-100"
           />
-          {/* Gradients */}
-          <div className="absolute inset-0 bg-gradient-to-b from-black/80 via-black/40 to-black/75 pointer-events-none" />
-          <div className="absolute inset-0 bg-radial from-transparent via-transparent to-black/40 pointer-events-none" />
+          {/* Bottom Gradient for typography legibility */}
+          <div className="absolute inset-x-0 bottom-0 h-3/4 bg-gradient-to-t from-black/85 via-black/40 to-transparent pointer-events-none" />
         </div>
 
         <Container className="relative z-10 pt-32 pb-20 text-center max-w-3xl">

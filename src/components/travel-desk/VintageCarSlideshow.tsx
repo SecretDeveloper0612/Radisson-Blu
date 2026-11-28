@@ -7,12 +7,16 @@ import { ChevronLeft, ChevronRight } from "lucide-react";
 interface VintageCarSlideshowProps {
   images: string[];
   alt?: string;
+  badge?: string;
+  subtitle?: string;
   intervalMs?: number;
 }
 
 export function VintageCarSlideshow({
   images,
   alt = "Rolls Royce Vintage Car Radisson Blu Rudrapur",
+  badge = "ROYAL CEREMONIAL FLEET",
+  subtitle = "Grand Wedding Entry & Photoshoot",
   intervalMs = 4000,
 }: VintageCarSlideshowProps) {
   const [currentIndex, setCurrentIndex] = useState(0);
@@ -67,17 +71,21 @@ export function VintageCarSlideshow({
       <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-black/20 z-15 pointer-events-none" />
 
       {/* Top Badge */}
-      <div className="absolute top-4 left-4 z-20">
-        <span className="px-3.5 py-1 rounded-full bg-black/60 backdrop-blur-md border border-[#C6A568]/50 text-[#C6A568] text-[11px] font-semibold uppercase tracking-[0.2em]">
-          ROYAL CEREMONIAL FLEET
-        </span>
-      </div>
+      {badge && (
+        <div className="absolute top-4 left-4 z-20">
+          <span className="px-3.5 py-1 rounded-full bg-black/60 backdrop-blur-md border border-[#C6A568]/50 text-[#C6A568] text-[11px] font-semibold uppercase tracking-[0.2em]">
+            {badge}
+          </span>
+        </div>
+      )}
 
       {/* Bottom Subtitle & Slide counter */}
       <div className="absolute bottom-3 left-4 right-4 z-20 flex items-center justify-between text-white pointer-events-none">
-        <span className="text-xs font-mono uppercase tracking-wider text-white/90 drop-shadow">
-          Grand Wedding Entry &amp; Photoshoot
-        </span>
+        {subtitle && (
+          <span className="text-xs font-mono uppercase tracking-wider text-white/90 drop-shadow">
+            {subtitle}
+          </span>
+        )}
         <span className="text-[11px] font-mono px-2 py-0.5 rounded-full bg-black/50 backdrop-blur-xs text-white/80 border border-white/20">
           {currentIndex + 1} / {slides.length}
         </span>

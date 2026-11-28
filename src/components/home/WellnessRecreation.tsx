@@ -321,8 +321,8 @@ export function WellnessRecreation() {
                 className="object-cover transition-transform duration-700 group-hover:scale-105"
               />
 
-              {/* Cinematic Vignette */}
-              <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/25 to-black/20 pointer-events-none" />
+              {/* Subtle Bottom-Only Scrim for Text Readability */}
+              <div className="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-black/85 via-black/40 to-transparent pointer-events-none" />
 
               {/* Floating Header Badges */}
               <div className="absolute top-5 left-5 right-5 flex items-center justify-between z-10">

@@ -127,12 +127,28 @@ export default async function VenueDetailPage({ params }: VenuePageProps) {
 
   return (
     <div className="flex flex-col min-h-screen bg-[#FAF8F5]">
-      {/* Venue Detail Hero with Slideshow */}
-      <section className="relative h-[72vh] min-h-[580px] max-h-[780px] flex items-end overflow-hidden bg-neutral-950">
-        <VenueHeroSlideshow
-          images={[venue.featuredImage, ...venue.galleryImages]}
-          venueName={venue.name}
-        />
+      {/* Venue Detail Hero with Video or Slideshow */}
+      <section className="relative h-[85vh] min-h-[680px] max-h-[920px] flex items-end overflow-hidden bg-neutral-950">
+        {venue.heroVideo ? (
+          <div className="absolute inset-0 z-0 overflow-hidden pointer-events-none">
+            <video
+              autoPlay
+              loop
+              muted
+              playsInline
+              poster={venue.featuredImage}
+              className="w-full h-full object-cover"
+            >
+              <source src={venue.heroVideo} type="video/mp4" />
+            </video>
+            <div className="absolute inset-x-0 bottom-0 h-3/5 bg-gradient-to-t from-black/85 via-black/40 to-transparent" />
+          </div>
+        ) : (
+          <VenueHeroSlideshow
+            images={[venue.featuredImage, ...venue.galleryImages]}
+            venueName={venue.name}
+          />
+        )}
 
         <Container className="relative z-20 pb-16 sm:pb-20 pt-32 sm:pt-40 w-full">
           {/* Breadcrumb Navigation Pill */}

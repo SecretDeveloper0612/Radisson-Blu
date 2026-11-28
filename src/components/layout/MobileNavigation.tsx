@@ -128,7 +128,7 @@ export function MobileNavigation({
                                   }}
                                   className="px-2 py-0.5 rounded bg-[#FAF8F5] border border-[#E8E8F0] text-[#AA8B54] flex items-center gap-1 text-[10px] uppercase tracking-wider font-semibold"
                                 >
-                                  <span>9 Events</span>
+                                  <span>{sapphireCeremonies.length} Events</span>
                                   <ChevronDown
                                     className={`w-3 h-3 transition-transform duration-200 ${
                                       sapphireExpanded ? "rotate-180" : ""

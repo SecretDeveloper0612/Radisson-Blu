@@ -122,17 +122,20 @@ const popularDestinations = [
 export default function TravelDeskPage() {
   return (
     <div className="flex flex-col min-h-screen bg-[#FAF8F5]">
-      {/* Hero Section */}
+      {/* Hero Section with Autoplay Looping Video */}
       <section className="relative h-[65vh] min-h-[500px] max-h-[680px] flex items-end overflow-hidden bg-neutral-950">
-        <Image
-          src="/vintage/travel-desk-vintage-chauffeur.jpg"
-          alt="Radisson Blu Hotel Rudrapur Vintage Rolls Royce & Chauffeured Travel Services"
-          fill
-          priority
-          sizes="100vw"
-          className="object-cover object-[center_35%] opacity-90"
-        />
-        <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/35 to-black/20" />
+        <video
+          autoPlay
+          loop
+          muted
+          playsInline
+          poster="/vintage/travel-desk-vintage-chauffeur.jpg"
+          className="absolute inset-0 w-full h-full object-cover object-[center_35%] opacity-90 pointer-events-none"
+        >
+          <source src="/vintage-video/vintage-hero.mp4" type="video/mp4" />
+          <source src="/vintage%20Video/lv_0_20261128094643.mp4" type="video/mp4" />
+        </video>
+        <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/35 to-black/20 pointer-events-none" />
 
         <Container className="relative z-20 pb-16 sm:pb-20 pt-32 w-full">
           <div className="flex flex-wrap items-center gap-2 mb-3">
@@ -409,27 +412,18 @@ export default function TravelDeskPage() {
 
             {/* Card 3: DJ ON WHEELS */}
             <div className="rounded-3xl border border-[#C6A568]/40 bg-gradient-to-b from-[#FAF8F5] via-white to-[#FAF8F5] overflow-hidden shadow-lg hover:shadow-xl hover:border-[#AA8B54] transition-all duration-300 flex flex-col justify-between group">
-              {/* Card Photo Header */}
-              <div className="relative aspect-[16/9] w-full overflow-hidden bg-neutral-900">
-                <Image
-                  src="/vintage/vintage-baraat-arrival.jpg"
-                  alt="DJ on Wheels Baraat & Celebration Fleet"
-                  fill
-                  sizes="(max-width: 1024px) 100vw, 50vw"
-                  className="object-cover group-hover:scale-105 transition-transform duration-700"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" />
-                <div className="absolute top-4 left-4">
-                  <span className="px-3.5 py-1 rounded-full bg-black/60 backdrop-blur-md border border-[#C6A568]/50 text-[#C6A568] text-[11px] font-semibold uppercase tracking-[0.2em]">
-                    HIGH-OCTANE CELEBRATION
-                  </span>
-                </div>
-                <div className="absolute bottom-3 left-4 text-white">
-                  <span className="text-xs font-mono uppercase tracking-wider text-white/90">
-                    Mobile Sound &amp; Dynamic Lighting Setup
-                  </span>
-                </div>
-              </div>
+              {/* Card Photo Slideshow Header */}
+              <VintageCarSlideshow
+                images={[
+                  "/dj-on-wheels/dj-wheels-1.png",
+                  "/dj-on-wheels/dj-wheels-2.png",
+                  "/Vintage-DJ-WHeel/19553f29-51f7-4f54-9558-625fdd6f1ef3.png",
+                  "/Vintage-DJ-WHeel/fef8b345-123b-45c1-bf4f-feef5b795e8e.png",
+                ].slice(0, 2)}
+                alt="DJ on Wheels Baraat & Celebration Fleet"
+                badge="HIGH-OCTANE CELEBRATION"
+                subtitle="Mobile Sound & Dynamic Lighting Setup"
+              />
 
               <div className="p-7 sm:p-9 space-y-6 flex-1 flex flex-col justify-between">
                 <div className="space-y-6">
@@ -516,27 +510,16 @@ export default function TravelDeskPage() {
 
             {/* Card 4: BAR ON CAR */}
             <div className="rounded-3xl border border-[#C6A568]/40 bg-gradient-to-b from-[#FAF8F5] via-white to-[#FAF8F5] overflow-hidden shadow-lg hover:shadow-xl hover:border-[#AA8B54] transition-all duration-300 flex flex-col justify-between group">
-              {/* Card Photo Header */}
-              <div className="relative aspect-[16/9] w-full overflow-hidden bg-neutral-900">
-                <Image
-                  src="/hotel-photos/k2-bar.jpg"
-                  alt="Bar on Car Bespoke Mobile Beverage Bar"
-                  fill
-                  sizes="(max-width: 1024px) 100vw, 50vw"
-                  className="object-cover group-hover:scale-105 transition-transform duration-700"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" />
-                <div className="absolute top-4 left-4">
-                  <span className="px-3.5 py-1 rounded-full bg-black/60 backdrop-blur-md border border-[#C6A568]/50 text-[#C6A568] text-[11px] font-semibold uppercase tracking-[0.2em]">
-                    LUXURY MOBILE LOUNGE
-                  </span>
-                </div>
-                <div className="absolute bottom-3 left-4 text-white">
-                  <span className="text-xs font-mono uppercase tracking-wider text-white/90">
-                    Artisanal Cocktails &amp; Chilled Beverage Stations
-                  </span>
-                </div>
-              </div>
+              {/* Card Photo Slideshow Header */}
+              <VintageCarSlideshow
+                images={[
+                  "/bar-on-car/bar-car-1.png",
+                  "/bar-on-car/bar-car-2.png",
+                ]}
+                alt="Bar on Car Bespoke Mobile Beverage Bar"
+                badge="LUXURY MOBILE LOUNGE"
+                subtitle="Artisanal Cocktails & Chilled Beverage Stations"
+              />
 
               <div className="p-7 sm:p-9 space-y-6 flex-1 flex flex-col justify-between">
                 <div className="space-y-6">

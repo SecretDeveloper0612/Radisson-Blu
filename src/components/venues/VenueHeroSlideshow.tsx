@@ -71,16 +71,10 @@ export function VenueHeroSlideshow({
         </div>
       ))}
 
-      {/* Cinematic Overlays: Top scrim for header navbar contrast, bottom scrim for hero typography legibility */}
+      {/* Cinematic Overlays: Bottom scrim only for hero typography legibility; top is clear for glassmorphic navbar */}
       <div className="absolute inset-0 z-15 pointer-events-none">
-        {/* Top Scrim (Protects Navbar text contrast against bright chandeliers & ceilings) */}
-        <div className="absolute inset-x-0 top-0 h-44 bg-gradient-to-b from-black/85 via-black/45 to-transparent" />
-
-        {/* Ambient Subtle Vignette */}
-        <div className="absolute inset-0 bg-radial from-transparent via-black/10 to-black/35" />
-
         {/* Bottom Scrim (Light black overlay for title legibility without blue tint) */}
-        <div className="absolute inset-x-0 bottom-0 h-3/5 bg-gradient-to-t from-black/75 via-black/30 to-transparent" />
+        <div className="absolute inset-x-0 bottom-0 h-3/5 bg-gradient-to-t from-black/85 via-black/40 to-transparent" />
       </div>
 
       {/* Navigation Controls only shown if more than 1 image */}

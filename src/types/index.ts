@@ -69,6 +69,7 @@ export interface VenueItem {
   fullDescription: string;
   featuredImage: string;
   galleryImages: string[];
+  heroVideo?: string;
   isUpcoming?: boolean;
   statusBadge?: string;
   specs: {

@@ -227,6 +227,8 @@ export function Header() {
     }
   };
 
+  const isVenuePage = pathname?.startsWith("/venues");
+
   return (
     <>
       <header
@@ -234,6 +236,8 @@ export function Header() {
           "fixed top-0 left-0 right-0 z-40 transition-all duration-300 w-full",
           isScrolled
             ? "bg-white/95 backdrop-blur-md border-b border-[#E8E8F0] shadow-sm py-3.5"
+            : isVenuePage
+            ? "bg-black/35 backdrop-blur-xl border-b border-white/15 shadow-[0_8px_32px_0_rgba(0,0,0,0.25)] py-4"
             : "bg-gradient-to-b from-black/70 via-black/30 to-transparent py-5"
         )}
       >
@@ -407,7 +411,7 @@ export function Header() {
                                       <div className="flex items-center justify-between pb-2.5 mb-2.5 border-b border-[#E8E8F0] shrink-0">
                                         <div>
                                           <span className="text-[10px] uppercase tracking-[0.22em] text-[#AA8B54] font-semibold block">
-                                            Sapphire Celebrations (9)
+                                            Sapphire Celebrations ({sapphireCeremonies.length})
                                           </span>
                                           <span className="text-[10px] text-[#77766D] font-light">
                                             Pillarless ballroom &amp; pre-function lawn
