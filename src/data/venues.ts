@@ -908,7 +908,11 @@ export const nh87PoolLawnEvents: CeremonyItem[] = [
     href: "/venues/nh87-pool-lawn/wedding",
     guestCapacity: "200 - 600 Guests",
     recommendedTime: "Evening & Starlit Night (6:00 PM onwards)",
-    image: "/hotel-photos/facade-pool.jpg",
+    image: "/pool-wedding/IMG_8451.JPG",
+    galleryImages: [
+      "/pool-wedding/IMG_8451.JPG",
+      "/pool-wedding/IMG_8445.JPG",
+    ],
   },
   {
     id: "nh87-pool-roka",
@@ -1061,7 +1065,11 @@ export const poolLawnEvents: CeremonyItem[] = [
     href: "/venues/pool-lawn/wedding",
     guestCapacity: "Up to 500 Guests",
     recommendedTime: "Evening Muhurat & Twilight Reception",
-    image: "/hotel-photos/facade-pool.jpg",
+    image: "/pool-wedding/IMG_8451.JPG",
+    galleryImages: [
+      "/pool-wedding/IMG_8451.JPG",
+      "/pool-wedding/IMG_8445.JPG",
+    ],
   },
   {
     id: "pool-roka",
