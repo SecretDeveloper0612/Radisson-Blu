@@ -173,7 +173,7 @@ export function VenueGalleryWindow({
                 {targetVenue ? `${targetVenue.name} Visual Showcase` : "Venues Visual Showcase"}
               </span>
               <span className="text-[10px] font-sans font-semibold uppercase tracking-widest px-2.5 py-0.5 rounded-full bg-[#FAF8F5] text-[#AA8B54] border border-[#E8E8F0] hidden sm:inline-block">
-                {filteredPhotos.length} Photos
+                {filteredPhotos.length} {filteredPhotos.length === 1 ? "Photo" : "Photos"}
               </span>
             </h2>
             <p className="text-[11px] text-[#5A5A68] hidden sm:block">
@@ -264,18 +264,34 @@ export function VenueGalleryWindow({
               No photos found for this venue.
             </div>
           ) : (
-            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 sm:gap-6">
+            <div
+              className={
+                filteredPhotos.length === 1
+                  ? "max-w-4xl mx-auto"
+                  : filteredPhotos.length === 2
+                    ? "grid grid-cols-1 md:grid-cols-2 gap-6 max-w-5xl mx-auto"
+                    : "grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 sm:gap-6"
+              }
+            >
               {filteredPhotos.map((photo, idx) => (
                 <div
                   key={photo.id}
                   onClick={() => setSelectedPhotoIndex(idx)}
-                  className="group relative aspect-[4/3] rounded-xl overflow-hidden bg-slate-100 border border-[#E8E8F0] cursor-pointer hover:border-[#C6A568] shadow-sm hover:shadow-xl transition-all duration-300"
+                  className={`group relative ${
+                    filteredPhotos.length === 1 ? "aspect-[16/10]" : "aspect-[4/3]"
+                  } rounded-xl overflow-hidden bg-slate-100 border border-[#E8E8F0] cursor-pointer hover:border-[#C6A568] shadow-sm hover:shadow-xl transition-all duration-300`}
                 >
                   <Image
                     src={photo.src}
                     alt={photo.alt}
                     fill
-                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+                    sizes={
+                      filteredPhotos.length === 1
+                        ? "(max-width: 1024px) 100vw, 896px"
+                        : filteredPhotos.length === 2
+                          ? "(max-width: 768px) 100vw, 50vw"
+                          : "(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+                    }
                     className="object-cover transition-transform duration-500 group-hover:scale-105"
                   />
                   {/* Subtle Gradient Overlay on Hover */}

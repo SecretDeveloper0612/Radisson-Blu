@@ -1335,7 +1335,7 @@ export function Header() {
                             }
 
                             // Temporarily hidden from dropdown
-                            if (venue.slug === "nh87-pool-lawn") return null;
+                            if (venue.slug === "nh87-pool-lawn" || venue.slug === "meeting-room") return null;
 
                             if (venue.slug === "nh87-pool-lawn") {
                               return (
@@ -1525,7 +1525,7 @@ export function Header() {
                                             : "bg-[#FAF8F5] text-[#8C7A5B] group-hover/item:bg-[#C6A568]/15 group-hover/item:text-[#AA8B54]"
                                         )}
                                       >
-                                        8 Events
+                                        {poolLawnEvents.length} Events
                                       </span>
                                       <ChevronRight
                                         className={cn(
@@ -1552,7 +1552,7 @@ export function Header() {
                                       <div className="flex items-center justify-between pb-2.5 mb-2.5 border-b border-[#E8E8F0] shrink-0">
                                         <div>
                                           <span className="text-[10px] uppercase tracking-[0.22em] text-[#AA8B54] font-semibold block">
-                                            Pool Lawn Celebrations (8)
+                                            Pool Lawn Celebrations ({poolLawnEvents.length})
                                           </span>
                                           <span className="text-[10px] text-[#77766D] font-light">
                                             Outdoor Weddings &amp; Galas

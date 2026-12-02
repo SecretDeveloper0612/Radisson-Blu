@@ -34,6 +34,63 @@ export default function AirbnbGalleryHero({
 
   const totalCount = validImages.length;
 
+  // If there is only 1 image, display a clean full-width hero showcase without fallback filler photos
+  if (totalCount === 1) {
+    return (
+      <>
+        <div className="relative w-full">
+          <div
+            onClick={() => setWindowOpen(true)}
+            className="relative h-[320px] sm:h-[440px] md:h-[520px] lg:h-[580px] rounded-2xl overflow-hidden shadow-xl bg-neutral-900 border border-[#E8E8F0] cursor-pointer group"
+          >
+            <Image
+              src={validImages[0]}
+              alt={`${title} photo`}
+              fill
+              priority
+              sizes="100vw"
+              className="object-cover group-hover:scale-105 transition-transform duration-700"
+            />
+            <div className="absolute inset-0 bg-black/10 group-hover:bg-black/0 transition-colors" />
+
+            <button
+              type="button"
+              onClick={(e) => {
+                e.stopPropagation();
+                setWindowOpen(true);
+              }}
+              className="hidden md:inline-flex absolute right-4 bottom-4 items-center gap-2 px-4 py-2 rounded-lg bg-white/95 hover:bg-white text-[#0E0D35] border border-black/10 shadow-lg text-xs font-semibold uppercase tracking-wider backdrop-blur-md transition-all duration-200 hover:scale-105 cursor-pointer z-10"
+            >
+              <Grid3X3 className="w-3.5 h-3.5 text-[#AA8B54]" />
+              <span>View Photo</span>
+            </button>
+          </div>
+
+          {/* Mobile "View Photo" Floating Button */}
+          <div className="md:hidden mt-2 flex justify-end">
+            <button
+              type="button"
+              onClick={() => setWindowOpen(true)}
+              className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-lg bg-white text-[#0E0D35] border border-[#E8E8F0] shadow-sm text-xs font-medium"
+            >
+              <Grid3X3 className="w-3.5 h-3.5 text-[#AA8B54]" />
+              <span>View Photo</span>
+            </button>
+          </div>
+        </div>
+
+        {/* Full Screen Lightbox Modal */}
+        <VenueGalleryWindow
+          isOpen={windowOpen}
+          onClose={() => setWindowOpen(false)}
+          customImages={validImages}
+          customTitle={`${venueName} — ${title}`}
+          initialVenueSlug={venueSlug}
+        />
+      </>
+    );
+  }
+
   // If there are exactly 2 images, display a clean 2-column side-by-side gallery
   if (totalCount === 2) {
     return (
