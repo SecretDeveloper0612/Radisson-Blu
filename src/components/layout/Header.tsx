@@ -246,7 +246,7 @@ export function Header() {
             <span className="font-serif text-lg sm:text-xl lg:text-2xl tracking-[0.24em] font-medium transition-colors leading-none text-center pl-1 text-[#0E0D35] group-hover:text-[#AA8B54]">
               VYAH
             </span>
-            <span className="text-[9px] sm:text-[10px] uppercase tracking-[0.22em] text-[#C6A568] mt-1 font-sans font-light text-center">
+            <span className="text-[9px] sm:text-[10px] uppercase tracking-[0.22em] text-[#B59457] [-webkit-text-stroke:0.4px_#000000] mt-1 font-sans font-light text-center">
               By Radisson Blu Rudrapur
             </span>
           </Link>

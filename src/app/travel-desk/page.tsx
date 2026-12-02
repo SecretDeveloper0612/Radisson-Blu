@@ -157,7 +157,7 @@ export default function TravelDeskPage() {
 
           <div className="pt-6 flex flex-wrap items-center gap-4">
             <a
-              href="https://wa.me/918171000114?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20Travel%20Desk%20services%20at%20Radisson%20Blu%20Rudrapur"
+              href="https://wa.me/918171000131?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20Travel%20Desk%20services%20at%20Radisson%20Blu%20Rudrapur"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-[#25D366] hover:bg-[#20ba59] text-white text-xs uppercase tracking-wider font-semibold shadow-md transition-all hover:scale-105"
@@ -167,11 +167,11 @@ export default function TravelDeskPage() {
             </a>
 
             <a
-              href="tel:+918171000114"
+              href="tel:+918171000131"
               className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-white/10 hover:bg-white/20 text-white border border-white/20 backdrop-blur-md text-xs uppercase tracking-wider font-semibold transition-all"
             >
               <Phone className="w-4 h-4 text-[#C6A568]" />
-              <span>Call Concierge: +91 8171000114</span>
+              <span>Call Concierge: +91 8171000131</span>
             </a>
           </div>
         </Container>
@@ -267,7 +267,7 @@ export default function TravelDeskPage() {
 
                 <div className="pt-6 border-t border-[#E8E8F0] flex flex-col sm:flex-row items-center gap-3">
                   <a
-                    href="https://wa.me/918171000114?text=Hello%2C%20I%20would%20like%20to%20reserve%20the%20Rolls%20Royce%20Vintage%20Car%20at%20Radisson%20Blu%20Rudrapur"
+                    href="https://wa.me/918171000131?text=Hello%2C%20I%20would%20like%20to%20reserve%20the%20Rolls%20Royce%20Vintage%20Car%20at%20Radisson%20Blu%20Rudrapur"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="w-full sm:flex-1 inline-flex items-center justify-center gap-2 py-3.5 px-6 rounded-xl bg-[#0E0D35] hover:bg-[#AA8B54] text-white text-xs font-semibold uppercase tracking-wider transition-all shadow-sm"
@@ -276,7 +276,7 @@ export default function TravelDeskPage() {
                     <span>Reserve Vintage Car</span>
                   </a>
                   <a
-                    href="tel:+918171000114"
+                    href="tel:+918171000131"
                     className="w-full sm:w-auto inline-flex items-center justify-center gap-2 py-3.5 px-5 rounded-xl border border-[#E8E8F0] text-[#0E0D35] hover:border-[#AA8B54] text-xs font-medium uppercase tracking-wider transition-colors"
                   >
                     <Phone className="w-3.5 h-3.5 text-[#AA8B54]" />
@@ -363,7 +363,7 @@ export default function TravelDeskPage() {
 
                 <div className="pt-6 border-t border-[#E8E8F0] flex flex-col sm:flex-row items-center gap-3">
                   <a
-                    href="https://wa.me/918171000114?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20DJ%20on%20Wheels%20at%20Radisson%20Blu%20Rudrapur"
+                    href="https://wa.me/918171000131?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20DJ%20on%20Wheels%20at%20Radisson%20Blu%20Rudrapur"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="w-full sm:flex-1 inline-flex items-center justify-center gap-2 py-3.5 px-6 rounded-xl bg-[#0E0D35] hover:bg-[#AA8B54] text-white text-xs font-semibold uppercase tracking-wider transition-all shadow-sm"
@@ -372,7 +372,7 @@ export default function TravelDeskPage() {
                     <span>Reserve DJ on Wheels</span>
                   </a>
                   <a
-                    href="tel:+918171000114"
+                    href="tel:+918171000131"
                     className="w-full sm:w-auto inline-flex items-center justify-center gap-2 py-3.5 px-5 rounded-xl border border-[#E8E8F0] text-[#0E0D35] hover:border-[#AA8B54] text-xs font-medium uppercase tracking-wider transition-colors"
                   >
                     <Phone className="w-3.5 h-3.5 text-[#AA8B54]" />
@@ -459,7 +459,7 @@ export default function TravelDeskPage() {
 
                 <div className="pt-6 border-t border-[#E8E8F0] flex flex-col sm:flex-row items-center gap-3">
                   <a
-                    href="https://wa.me/918171000114?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20Bar%20on%20Wheels%20at%20Radisson%20Blu%20Rudrapur"
+                    href="https://wa.me/918171000131?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20Bar%20on%20Wheels%20at%20Radisson%20Blu%20Rudrapur"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="w-full sm:flex-1 inline-flex items-center justify-center gap-2 py-3.5 px-6 rounded-xl bg-[#0E0D35] hover:bg-[#AA8B54] text-white text-xs font-semibold uppercase tracking-wider transition-all shadow-sm"
@@ -468,7 +468,7 @@ export default function TravelDeskPage() {
                     <span>Reserve Bar on Wheels</span>
                   </a>
                   <a
-                    href="tel:+918171000114"
+                    href="tel:+918171000131"
                     className="w-full sm:w-auto inline-flex items-center justify-center gap-2 py-3.5 px-5 rounded-xl border border-[#E8E8F0] text-[#0E0D35] hover:border-[#AA8B54] text-xs font-medium uppercase tracking-wider transition-colors"
                   >
                     <Phone className="w-3.5 h-3.5 text-[#AA8B54]" />
@@ -583,20 +583,20 @@ export default function TravelDeskPage() {
 
                 <div className="pt-6 border-t border-[#E8E8F0] flex flex-col sm:flex-row items-center gap-3">
                   <a
-                    href="https://wa.me/918171000114?text=Hello%2C%20I%20would%20like%20to%20book%20a%20Local%20Ride%20at%20Radisson%20Blu%20Rudrapur"
+                    href="https://wa.me/918171000131?text=Hello%2C%20I%20would%20like%20to%20book%20a%20Local%20Ride%20at%20Radisson%20Blu%20Rudrapur"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="w-full sm:flex-1 inline-flex items-center justify-center gap-2 py-3.5 px-6 rounded-xl bg-[#25D366] hover:bg-[#20ba59] text-white text-xs font-semibold uppercase tracking-wider transition-all shadow-sm"
+                    className="w-full sm:flex-1 inline-flex items-center justify-center gap-2 py-3.5 px-6 rounded-xl bg-[#0E0D35] hover:bg-[#AA8B54] text-white text-xs font-semibold uppercase tracking-wider transition-all shadow-sm"
                   >
-                    <MessageCircle className="w-4 h-4 fill-current" />
+                    <MessageCircle className="w-4 h-4 text-[#C6A568]" />
                     <span>Book Local Ride</span>
                   </a>
                   <a
-                    href="tel:+918171000114"
+                    href="tel:+918171000131"
                     className="w-full sm:w-auto inline-flex items-center justify-center gap-2 py-3.5 px-5 rounded-xl border border-[#E8E8F0] text-[#0E0D35] hover:border-[#AA8B54] text-xs font-medium uppercase tracking-wider transition-colors"
                   >
                     <Phone className="w-3.5 h-3.5 text-[#AA8B54]" />
-                    <span>+91 8171000114</span>
+                    <span>Call Desk</span>
                   </a>
                 </div>
               </div>
@@ -647,7 +647,7 @@ export default function TravelDeskPage() {
 
                   <div className="pt-5 mt-5 border-t border-[#F0EFEA]">
                     <a
-                      href="https://wa.me/918171000114?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20Travel%20Desk%20services"
+                      href="https://wa.me/918171000131?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20Travel%20Desk%20services"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-[#AA8B54] hover:text-[#0E0D35] transition-colors"
@@ -726,7 +726,7 @@ export default function TravelDeskPage() {
 
                   <div className="pt-4 border-t border-[#F0EFEA] flex items-center justify-between">
                     <a
-                      href={`https://wa.me/918171000114?text=Hello%2C%20I%20would%20like%20to%20book%20a%20trip%20to%20${encodeURIComponent(
+                      href={`https://wa.me/918171000131?text=Hello%2C%20I%20would%20like%20to%20book%20a%20trip%20to%20${encodeURIComponent(
                         dest.name
                       )}%20via%20Radisson%20Travel%20Desk`}
                       target="_blank"
@@ -762,7 +762,7 @@ export default function TravelDeskPage() {
 
             <div className="flex flex-col sm:flex-row items-center gap-3 shrink-0 w-full sm:w-auto">
               <a
-                href="https://wa.me/918171000114?text=Hello%2C%20I%20would%20like%20to%20book%20a%20car%20with%20Radisson%20Travel%20Desk"
+                href="https://wa.me/918171000131?text=Hello%2C%20I%20would%20like%20to%20book%20a%20car%20with%20Radisson%20Travel%20Desk"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-4 rounded-xl bg-[#25D366] hover:bg-[#20ba59] text-white text-xs uppercase tracking-wider font-semibold shadow-lg transition-all"
@@ -772,11 +772,11 @@ export default function TravelDeskPage() {
               </a>
 
               <a
-                href="tel:+918171000114"
+                href="tel:+918171000131"
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-4 rounded-xl bg-white/10 hover:bg-white text-white hover:text-[#0E0D35] border border-white/20 text-xs uppercase tracking-wider font-semibold transition-all"
               >
                 <Phone className="w-4 h-4 text-[#C6A568]" />
-                <span>+91 8171000114</span>
+                <span>+91 8171000131</span>
               </a>
             </div>
           </div>
