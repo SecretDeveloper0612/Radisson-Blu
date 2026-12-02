@@ -15,7 +15,7 @@ export function HeroSection() {
   };
 
   return (
-    <div className="relative min-h-screen w-full flex items-center justify-center overflow-hidden bg-black">
+    <div className="relative min-h-[85dvh] sm:min-h-[88vh] w-full flex items-center justify-center overflow-hidden bg-black">
       {/* Background Video with Cinematic Overlay */}
       <div className="absolute inset-0 z-0 overflow-hidden">
         <video
@@ -40,59 +40,65 @@ export function HeroSection() {
         <div className="absolute inset-0 bg-radial from-transparent via-transparent to-black/25" />
       </div>
 
-      {/* Hero Content Centered Vertically in Full Screen */}
-      <Container className="relative z-10 pt-28 pb-20 sm:pt-32 sm:pb-24 flex flex-col justify-center min-h-screen">
-        <div className="max-w-3xl space-y-6">
+      {/* Hero Content Centered Vertically */}
+      <Container className="relative z-10 pt-24 pb-16 sm:pt-28 sm:pb-20 flex flex-col justify-center min-h-[85dvh] sm:min-h-[88vh]">
+        <div className="max-w-3xl space-y-4 sm:space-y-6">
           {/* Eyebrow Label */}
-          <div className="inline-flex items-center gap-3">
-            <span className="w-8 h-[1px] bg-[#C6A568]" />
-            <span className="text-xs sm:text-sm font-semibold uppercase tracking-[0.25em] text-[#C6A568]">
+          <div className="inline-flex items-center gap-2 sm:gap-3">
+            <span className="w-6 sm:w-8 h-[1px] bg-[#C6A568]" />
+            <span className="text-[10px] sm:text-xs md:text-sm font-semibold uppercase tracking-[0.2em] sm:tracking-[0.25em] text-[#C6A568] drop-shadow-sm">
               VYAH BY RADISSON BLU RUDRAPUR
             </span>
           </div>
 
           {/* Headline */}
-          <h1 className="font-serif text-4xl sm:text-6xl md:text-7xl lg:text-[5.25rem] text-[#F7F4EC] font-normal leading-[1.06] tracking-tight">
+          <h1 className="font-serif text-3xl xs:text-4xl sm:text-6xl md:text-7xl lg:text-[5.25rem] text-[#F7F4EC] font-normal leading-[1.12] sm:leading-[1.06] tracking-tight drop-shadow-md">
             A stay, beautifully reimagined.
           </h1>
 
           {/* Supporting Copy */}
-          <p className="text-base sm:text-xl text-[#E4DED2]/90 font-light leading-relaxed max-w-2xl">
+          <p className="text-sm sm:text-lg md:text-xl text-[#E4DED2]/90 font-light leading-relaxed max-w-2xl drop-shadow-sm">
             Discover thoughtful comfort, memorable dining, and exceptional spaces for every occasion in the heart of Rudrapur.
           </p>
 
           {/* Category Tagline */}
-          <div className="pt-2 text-xs sm:text-sm uppercase tracking-[0.25em] text-[#C6A568]/90 font-medium">
-            STAY &bull; DINE &bull; MEET &bull; CELEBRATE
+          <div className="pt-1 text-[11px] sm:text-xs md:text-sm uppercase tracking-[0.22em] sm:tracking-[0.25em] text-[#C6A568]/95 font-medium flex flex-wrap items-center gap-1.5 sm:gap-2">
+            <span>STAY</span>
+            <span className="text-[#C6A568]/50">&bull;</span>
+            <span>DINE</span>
+            <span className="text-[#C6A568]/50">&bull;</span>
+            <span>MEET</span>
+            <span className="text-[#C6A568]/50">&bull;</span>
+            <span>CELEBRATE</span>
           </div>
 
           {/* Action CTAs */}
-          <div className="pt-4 flex flex-col items-start gap-4">
+          <div className="pt-3 sm:pt-4 flex flex-col items-stretch sm:items-start gap-3 sm:gap-4">
             {/* Direct Contact Phone Numbers before buttons */}
-            <div className="flex flex-wrap items-center gap-3">
+            <div className="grid grid-cols-2 sm:flex sm:flex-wrap items-center gap-2 sm:gap-3 w-full sm:w-auto">
               <a
                 href="tel:+918171000131"
-                className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-black/45 hover:bg-[#AA8B54] text-[#F7F4EC] hover:text-white border border-white/20 hover:border-[#AA8B54] backdrop-blur-md transition-all duration-300 text-xs font-semibold tracking-wide shadow-md group hover:scale-105 active:scale-95"
+                className="inline-flex items-center justify-center gap-1.5 sm:gap-2 px-3 py-2.5 sm:px-3.5 sm:py-2 rounded-xl bg-black/50 hover:bg-[#AA8B54] text-[#F7F4EC] hover:text-white border border-white/15 hover:border-[#AA8B54] backdrop-blur-md transition-all duration-300 text-[11px] sm:text-xs font-semibold tracking-wide shadow-sm group hover:scale-[1.02] active:scale-95"
               >
-                <Phone className="w-3.5 h-3.5 text-[#C6A568] group-hover:text-white transition-colors" />
-                <span>+91 81710 00131</span>
+                <Phone className="w-3.5 h-3.5 text-[#C6A568] group-hover:text-white transition-colors shrink-0" />
+                <span className="truncate">+91 81710 00131</span>
               </a>
 
               <a
                 href="tel:+918171000114"
-                className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-black/45 hover:bg-[#AA8B54] text-[#F7F4EC] hover:text-white border border-white/20 hover:border-[#AA8B54] backdrop-blur-md transition-all duration-300 text-xs font-semibold tracking-wide shadow-md group hover:scale-105 active:scale-95"
+                className="inline-flex items-center justify-center gap-1.5 sm:gap-2 px-3 py-2.5 sm:px-3.5 sm:py-2 rounded-xl bg-black/50 hover:bg-[#AA8B54] text-[#F7F4EC] hover:text-white border border-white/15 hover:border-[#AA8B54] backdrop-blur-md transition-all duration-300 text-[11px] sm:text-xs font-semibold tracking-wide shadow-sm group hover:scale-[1.02] active:scale-95"
               >
-                <Phone className="w-3.5 h-3.5 text-[#C6A568] group-hover:text-white transition-colors" />
-                <span>+91 81710 00114</span>
+                <Phone className="w-3.5 h-3.5 text-[#C6A568] group-hover:text-white transition-colors shrink-0" />
+                <span className="truncate">+91 81710 00114</span>
               </a>
             </div>
 
-            <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 sm:gap-5 w-full sm:w-auto">
+            <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 sm:gap-5 w-full sm:w-auto pt-1 sm:pt-0">
               <Button
                 variant="primary-gold"
                 size="lg"
                 href="/contact?enquiryType=Room+Booking"
-                className="px-8 py-4 text-xs uppercase tracking-widest font-semibold shadow-lg hover:shadow-xl transition-all"
+                className="w-full sm:w-auto px-6 sm:px-8 py-3.5 sm:py-4 rounded-xl text-xs sm:text-xs uppercase tracking-widest font-semibold shadow-lg hover:shadow-xl transition-all active:scale-[0.98]"
               >
                 Book Your Stay
               </Button>
@@ -101,7 +107,7 @@ export function HeroSection() {
                 variant="gold-outline"
                 size="lg"
                 href="/venues"
-                className="px-8 py-4 text-xs uppercase tracking-widest flex items-center justify-center gap-2 group backdrop-blur-sm"
+                className="w-full sm:w-auto px-6 sm:px-8 py-3.5 sm:py-4 rounded-xl text-xs sm:text-xs uppercase tracking-widest font-semibold flex items-center justify-center gap-2 group bg-black/30 hover:bg-[#C6A568] hover:text-[#0E0D35] border border-[#C6A568] backdrop-blur-md transition-all active:scale-[0.98]"
               >
                 <span>Explore Our Venues</span>
                 <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
@@ -114,10 +120,10 @@ export function HeroSection() {
         <button
           onClick={scrollToContent}
           aria-label="Scroll down to explore"
-          className="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-1.5 text-xs uppercase tracking-[0.2em] text-[#C6A568]/70 hover:text-[#C6A568] transition-colors cursor-pointer group"
+          className="hidden xs:flex absolute bottom-6 sm:bottom-8 left-1/2 -translate-x-1/2 flex-col items-center gap-1 text-[10px] sm:text-xs uppercase tracking-[0.2em] text-[#C6A568]/70 hover:text-[#C6A568] transition-colors cursor-pointer group"
         >
-          <span className="text-[10px]">Scroll</span>
-          <ChevronDown className="w-4 h-4 animate-bounce text-[#C6A568]" />
+          <span>Scroll</span>
+          <ChevronDown className="w-3.5 h-3.5 sm:w-4 sm:h-4 animate-bounce text-[#C6A568]" />
         </button>
       </Container>
     </div>

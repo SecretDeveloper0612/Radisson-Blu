@@ -7,9 +7,9 @@ import Reveal from "@/components/ui/Reveal";
 
 export function IntroductionSection() {
   return (
-    <section id="radisson-experience-intro" className="py-20 sm:py-28 bg-white text-[#0E0D35] scroll-mt-10 overflow-hidden">
-      <Container size="wide">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+    <section id="radisson-experience-intro" className="py-10 sm:py-14 bg-white text-[#0E0D35] scroll-mt-10 overflow-hidden">
+      <div className="w-full mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
           {/* Left Column: Photographic Composition with Smooth Reveal */}
           <div className="lg:col-span-6 space-y-4">
             <Reveal direction="right">
@@ -39,37 +39,22 @@ export function IntroductionSection() {
             </Reveal>
 
             <Reveal direction="up" delayMs={200}>
-              <p className="text-base sm:text-lg text-[#77766D] leading-relaxed font-light">
-                Situated in the vibrant industrial center of Rudrapur, Radisson Hotel Rudrapur combines contemporary international hospitality with genuine warmth. Every space—from our acoustically balanced rooms to our grand celebratory ballrooms—is crafted with purpose and distinction.
-              </p>
+              <p className="text-[16px] text-[#77766D] leading-relaxed font-light">
+Discover the perfect blend of luxury, comfort, and warm hospitality at Radisson Blu Hotel, Rudrapur. Unwind in elegantly designed rooms that offer the perfect balance of style and convenience, whether you're travelling for business or leisure. Rejuvenate your senses with our exceptional wellness facilities, featuring a refreshing swimming pool, state-of-the-art fitness centre, luxurious spa, and professional salon services.
+
+Celebrate life's most special moments at one of Rudrapur's finest wedding destinations. With stunning indoor and outdoor venues, elegant settings, bespoke catering, and expert event planning, we create the perfect backdrop for dream weddings, grand celebrations, and unforgettable memories.              </p>
             </Reveal>
 
             <Reveal direction="up" delayMs={300}>
-              <p className="text-sm sm:text-base text-[#77766D] leading-relaxed font-light">
-                Whether visiting for business summits in the SIDCUL industrial belt, hosting a majestic wedding ceremony at Sapphire or Queen&apos;s Field, or relishing artisanal recipes at NH 87, our dedicated team ensures your moments are effortless and memorable.
-              </p>
-            </Reveal>
+              <p className="text-[16px] text-[#77766D] leading-relaxed font-light">
+                From seamless business meetings and corporate gatherings to lavish weddings and social events, every occasion is elevated with personalised service and attention to detail. Explore the natural beauty surrounding Rudrapur, from lush green forests to exciting jungle safaris.
 
-            {/* Quick Highlights / Stats Grid to elevate blank space */}
-            <Reveal direction="up" delayMs={350}>
-              <div className="grid grid-cols-3 gap-4 pt-4 pb-2 border-y border-[#E8E8F0]">
-                <div>
-                  <span className="font-serif text-2xl sm:text-3xl text-[#0E0D35] block font-light">12+</span>
-                  <span className="text-[10px] sm:text-xs uppercase tracking-wider text-[#77766D]">Venues & Spaces</span>
-                </div>
-                <div>
-                  <span className="font-serif text-2xl sm:text-3xl text-[#0E0D35] block font-light">1,200+</span>
-                  <span className="text-[10px] sm:text-xs uppercase tracking-wider text-[#77766D]">Max Capacity</span>
-                </div>
-                <div>
-                  <span className="font-serif text-2xl sm:text-3xl text-[#0E0D35] block font-light">5-Star</span>
-                  <span className="text-[10px] sm:text-xs uppercase tracking-wider text-[#77766D]">Luxury Hospitality</span>
-                </div>
-              </div>
+At Radisson Blu Hotel, Rudrapur, every stay is an experience of luxury, every celebration becomes a cherished memory, and Perfect  Wedding Destination
+              </p>
             </Reveal>
           </div>
         </div>
-      </Container>
+      </div>
     </section>
   );
 }

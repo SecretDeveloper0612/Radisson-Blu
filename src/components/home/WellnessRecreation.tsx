@@ -203,7 +203,7 @@ export function WellnessRecreation() {
 
   return (
     <section
-      className="py-20 sm:py-28 bg-[#FAF8F5] text-[#0E0D35] relative overflow-hidden border-t border-[#E8E8F0]"
+      className="py-10 sm:py-14 bg-[#FAF8F5] text-[#0E0D35] relative overflow-hidden border-t border-[#E8E8F0]"
       aria-label="Wellness and Recreation Sanctuaries"
     >
       {/* Ambient background accents */}

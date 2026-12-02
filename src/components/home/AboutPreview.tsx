@@ -85,7 +85,7 @@ export function AboutPreview() {
             <Reveal direction="left" delayMs={150}>
               <div className="relative aspect-[4/5] w-full rounded-2xl overflow-hidden border border-[#E8E8F0] shadow-xl bg-slate-900 group">
                 <Image
-                  src="/hotel-photos/portico.jpg"
+                  src="/hotel-photos/facade-night.jpg"
                   alt="Radisson Hotel Rudrapur architectural grounds and hospitality entrance"
                   fill
                   sizes="(max-width: 1024px) 100vw, 50vw"

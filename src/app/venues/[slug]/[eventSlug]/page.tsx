@@ -12,6 +12,7 @@ import {
   Phone,
   Mail,
   Calendar,
+  CreditCard,
   MessageCircle,
   Maximize2,
 } from "lucide-react";
@@ -111,7 +112,21 @@ export default async function VenueEventDetailPage({
     <div className="flex flex-col min-h-screen bg-[#FAF8F5]">
       {/* Full-Width Cinematic Hero Section */}
       <section className="relative h-[80vh] min-h-[620px] max-h-[880px] w-full flex items-end overflow-hidden bg-neutral-950">
-        {heroImages.length > 1 ? (
+        {currentEvent.heroVideo ? (
+          <div className="absolute inset-0 z-0 overflow-hidden pointer-events-none">
+            <video
+              autoPlay
+              loop
+              muted
+              playsInline
+              poster={heroImage}
+              className="w-full h-full object-cover"
+            >
+              <source src={currentEvent.heroVideo} type="video/mp4" />
+            </video>
+            <div className="absolute inset-x-0 bottom-0 h-3/5 bg-gradient-to-t from-black/85 via-black/40 to-transparent" />
+          </div>
+        ) : heroImages.length > 1 ? (
           <VenueHeroSlideshow
             images={heroImages}
             venueName={`${venue.name} ${currentEvent.name}`}
@@ -209,7 +224,9 @@ export default async function VenueEventDetailPage({
                         Floor Space
                       </span>
                       <span className="font-serif text-sm sm:text-base text-[#0E0D35] font-medium">
-                        {venue.specs.area || "Spacious Layout"}
+                        {venue.slug === "sapphire"
+                          ? "Approx. 4,000 sq.ft."
+                          : venue.specs.area || "Spacious Layout"}
                       </span>
                     </div>
                   </div>
@@ -298,6 +315,16 @@ export default async function VenueEventDetailPage({
                       <Calendar className="w-4 h-4 text-[#C6A568] group-hover:text-white transition-colors" />
                       <span>Enquire Now</span>
                     </Link>
+
+                    <a
+                      href="https://razorpay.me/@rocklandhotelsrudrapurprivate"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="w-full inline-flex items-center justify-center gap-2 py-3.5 px-6 rounded-xl bg-[#C6A568] hover:bg-[#b59457] text-[#0E0D35] text-xs font-semibold uppercase tracking-wider transition-all shadow-sm"
+                    >
+                      <CreditCard className="w-4 h-4 text-[#0E0D35]" />
+                      <span>Pay Now</span>
+                    </a>
 
                     <a
                       href={siteConfig.contact.whatsappUrl}

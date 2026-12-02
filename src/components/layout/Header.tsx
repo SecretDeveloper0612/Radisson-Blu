@@ -233,12 +233,8 @@ export function Header() {
     <>
       <header
         className={cn(
-          "fixed top-0 left-0 right-0 z-40 transition-all duration-300 w-full",
-          isScrolled
-            ? "bg-white/95 backdrop-blur-md border-b border-[#E8E8F0] shadow-sm py-3.5"
-            : isVenuePage
-            ? "bg-black/35 backdrop-blur-xl border-b border-white/15 shadow-[0_8px_32px_0_rgba(0,0,0,0.25)] py-4"
-            : "bg-gradient-to-b from-black/70 via-black/30 to-transparent py-5"
+          "fixed top-0 left-0 right-0 z-40 transition-all duration-300 w-full bg-white/95 backdrop-blur-md border-b border-[#E8E8F0] shadow-sm",
+          isScrolled ? "py-3.5" : "py-4"
         )}
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12 flex items-center justify-between">
@@ -247,12 +243,7 @@ export function Header() {
             href="/"
             className="group flex flex-col items-center text-center focus:outline-none focus-visible:ring-1 focus-visible:ring-[#C6A568] rounded"
           >
-            <span
-              className={cn(
-                "font-serif text-lg sm:text-xl lg:text-2xl tracking-[0.24em] font-medium transition-colors leading-none text-center pl-1",
-                isScrolled ? "text-[#0E0D35] group-hover:text-[#AA8B54]" : "text-[#F7F4EC] group-hover:text-[#C6A568]"
-              )}
-            >
+            <span className="font-serif text-lg sm:text-xl lg:text-2xl tracking-[0.24em] font-medium transition-colors leading-none text-center pl-1 text-[#0E0D35] group-hover:text-[#AA8B54]">
               VYAH
             </span>
             <span className="text-[9px] sm:text-[10px] uppercase tracking-[0.22em] text-[#C6A568] mt-1 font-sans font-light text-center">
@@ -286,9 +277,7 @@ export function Header() {
                         "text-xs xl:text-[13px] uppercase tracking-[0.16em] font-medium transition-colors relative py-1 hover:text-[#C6A568] inline-flex items-center gap-1",
                         isActive
                           ? "text-[#C6A568] font-semibold"
-                          : isScrolled
-                          ? "text-[#2B2B38]"
-                          : "text-[#F7F4EC]/90"
+                          : "text-[#2B2B38]"
                       )}
                     >
                       <span>{link.label}</span>
@@ -384,7 +373,7 @@ export function Header() {
                                             : "bg-[#FAF8F5] text-[#8C7A5B] group-hover/item:bg-[#C6A568]/15 group-hover/item:text-[#AA8B54]"
                                         )}
                                       >
-                                        9 Events
+                                        {sapphireCeremonies.length} Events
                                       </span>
                                       <ChevronRight
                                         className={cn(
@@ -460,7 +449,7 @@ export function Header() {
                                       {/* Submenu Footer */}
                                       <div className="mt-3 pt-2.5 border-t border-[#E8E8F0] flex items-center justify-between text-xs">
                                         <span className="text-[#77766D] text-[10px] font-light">
-                                          Capacity up to 500 guests
+                                          Capacity up to 300 guests
                                         </span>
                                         <Link
                                           href="/contact?venue=sapphire"
@@ -526,7 +515,7 @@ export function Header() {
                                             : "bg-[#FAF8F5] text-[#8C7A5B] group-hover/item:bg-[#C6A568]/15 group-hover/item:text-[#AA8B54]"
                                         )}
                                       >
-                                        6 Events
+                                        {nh87Events.length} Events
                                       </span>
                                       <ChevronRight
                                         className={cn(
@@ -553,7 +542,7 @@ export function Header() {
                                       <div className="flex items-center justify-between pb-2.5 mb-2.5 border-b border-[#E8E8F0] shrink-0">
                                         <div>
                                           <span className="text-[10px] uppercase tracking-[0.22em] text-[#AA8B54] font-semibold block">
-                                            NH 87 Celebrations (6)
+                                            NH 87 Celebrations ({nh87Events.length})
                                           </span>
                                           <span className="text-[10px] text-[#77766D] font-light">
                                             Dining, lounge &amp; celebratory functions
@@ -1345,6 +1334,9 @@ export function Header() {
                               );
                             }
 
+                            // Temporarily hidden from dropdown
+                            if (venue.slug === "nh87-pool-lawn") return null;
+
                             if (venue.slug === "nh87-pool-lawn") {
                               return (
                                 <div
@@ -1690,9 +1682,7 @@ export function Header() {
                     isHome && "ml-4 xl:ml-8",
                     isActive
                       ? "text-[#C6A568] font-semibold"
-                      : isScrolled
-                      ? "text-[#2B2B38]"
-                      : "text-[#F7F4EC]/90"
+                      : "text-[#2B2B38]"
                   )}
                 >
                   {link.label}
@@ -1727,7 +1717,7 @@ export function Header() {
             <button
               onClick={() => setMobileMenuOpen(true)}
               aria-label="Open navigation menu"
-              className="p-2 text-[#F7F4EC] hover:text-[#C6A568] transition-colors focus:outline-none focus:ring-2 focus:ring-[#C6A568] rounded-md"
+              className="p-2 text-[#0E0D35] hover:text-[#AA8B54] transition-colors focus:outline-none focus:ring-2 focus:ring-[#C6A568] rounded-md"
             >
               <Menu className="w-6 h-6" />
             </button>

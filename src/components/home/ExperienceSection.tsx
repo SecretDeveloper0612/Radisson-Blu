@@ -21,7 +21,7 @@ export function ExperienceSection() {
       title: "Signature Dining",
       description:
         "Theatrical live kitchens and regional delicacies at NH 87, complemented by artisanal cocktails.",
-      image: "/hotel-photos/signature-dining-banquet.jpg",
+      image: "/RBLU PHOTOS/Restaurent/Restaurant.jpg",
       href: "/venues/nh-87",
       span: "lg:col-span-4",
     },
@@ -30,14 +30,14 @@ export function ExperienceSection() {
       title: "Celebrations & Events",
       description:
         "Regal ballrooms, lush manicured lawns, and executive meeting rooms for gatherings of all scales.",
-      image: "/RBLU PHOTOS/Sapphire/Banquet Cluster.jpg",
+      image: "/hotel-photos/celebrations-events-poolside.jpg",
       href: "/venues",
       span: "lg:col-span-4",
     },
   ];
 
   return (
-    <section className="py-20 sm:py-28 bg-white text-[#0E0D35] overflow-hidden border-t border-[#E8E8F0]">
+    <section className="py-10 sm:py-14 bg-white text-[#0E0D35] overflow-hidden border-t border-[#E8E8F0]">
       <Container>
         {/* Section Header */}
         <Reveal direction="up">

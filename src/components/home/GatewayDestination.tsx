@@ -170,7 +170,7 @@ export function GatewayDestination() {
   };
 
   return (
-    <section className="py-20 sm:py-28 bg-white text-[#0E0D35] relative overflow-hidden border-t border-[#E8E8F0]">
+    <section className="py-10 sm:py-14 bg-white text-[#0E0D35] relative overflow-hidden border-t border-[#E8E8F0]">
       <Container className="relative z-10">
         {/* Section Header with Left/Right Navigation Buttons */}
         <Reveal direction="up">

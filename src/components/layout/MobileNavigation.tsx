@@ -47,32 +47,49 @@ export function MobileNavigation({
     }
   }, [isOpen, onClose]);
 
-  if (!isOpen) return null;
-
   return (
     <div
       role="dialog"
       aria-modal="true"
-      className="fixed inset-0 z-50 flex flex-col bg-white text-[#0E0D35] animate-in fade-in duration-300"
+      className={`fixed inset-0 z-50 transition-all duration-400 ease-in-out ${
+        isOpen
+          ? "opacity-100 pointer-events-auto visible"
+          : "opacity-0 pointer-events-none invisible"
+      }`}
     >
-      {/* Top Bar with Branding and Close Button */}
-      <div className="flex items-center justify-between px-6 py-5 border-b border-[#E8E8F0]">
-        <div className="flex flex-col items-center text-center">
-          <span className="font-serif text-lg tracking-widest text-[#0E0D35] font-semibold pl-1">
-            VYAH
-          </span>
-          <span className="text-[9px] uppercase tracking-[0.2em] text-[#AA8B54]">
-            By Radisson Blu Rudrapur
-          </span>
+      {/* Dimmed backdrop with smooth blur */}
+      <div
+        className={`fixed inset-0 bg-black/60 backdrop-blur-xs transition-opacity duration-400 ease-in-out ${
+          isOpen ? "opacity-100" : "opacity-0"
+        }`}
+        onClick={onClose}
+        aria-hidden="true"
+      />
+
+      {/* Main Drawer Panel with smooth slide and fade */}
+      <div
+        className={`relative z-10 w-full h-full flex flex-col bg-white text-[#0E0D35] transition-transform duration-400 ease-[cubic-bezier(0.16,1,0.3,1)] ${
+          isOpen ? "translate-x-0" : "translate-x-full"
+        }`}
+      >
+        {/* Top Bar with Branding and Close Button */}
+        <div className="flex items-center justify-between px-6 py-5 border-b border-[#E8E8F0]">
+          <div className="flex flex-col items-center text-center">
+            <span className="font-serif text-lg tracking-widest text-[#0E0D35] font-semibold pl-1">
+              VYAH
+            </span>
+            <span className="text-[9px] uppercase tracking-[0.2em] text-[#AA8B54]">
+              By Radisson Blu Rudrapur
+            </span>
+          </div>
+          <button
+            onClick={onClose}
+            aria-label="Close menu"
+            className="p-2 text-[#0E0D35] hover:text-[#AA8B54] transition-colors focus:outline-none focus:ring-2 focus:ring-[#C6A568] rounded-md active:scale-95"
+          >
+            <X className="w-6 h-6" />
+          </button>
         </div>
-        <button
-          onClick={onClose}
-          aria-label="Close menu"
-          className="p-2 text-[#0E0D35] hover:text-[#AA8B54] transition-colors focus:outline-none focus:ring-2 focus:ring-[#C6A568] rounded-md"
-        >
-          <X className="w-6 h-6" />
-        </button>
-      </div>
 
       {/* Nav Links */}
       <div className="flex-1 overflow-y-auto px-6 py-8 flex flex-col justify-between">
@@ -183,7 +200,7 @@ export function MobileNavigation({
                                   }}
                                   className="px-2 py-0.5 rounded bg-[#FAF8F5] border border-[#E8E8F0] text-[#AA8B54] flex items-center gap-1 text-[10px] uppercase tracking-wider font-semibold"
                                 >
-                                  <span>6 Events</span>
+                                  <span>{nh87Events.length} Events</span>
                                   <ChevronDown
                                     className={`w-3 h-3 transition-transform duration-200 ${
                                       nh87Expanded ? "rotate-180" : ""
@@ -493,6 +510,9 @@ export function MobileNavigation({
                           );
                         }
 
+                        // Temporarily hidden from dropdown
+                        if (venue.slug === "nh87-pool-lawn") return null;
+
                         if (venue.slug === "nh87-pool-lawn") {
                           return (
                             <div key={venue.id} className="border-b border-[#F0EFEA] last:border-b-0 pb-1.5">
@@ -688,6 +708,7 @@ export function MobileNavigation({
         </div>
       </div>
     </div>
+  </div>
   );
 }
 

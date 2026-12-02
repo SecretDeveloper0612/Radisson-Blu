@@ -304,7 +304,7 @@ export default async function VenueDetailPage({ params }: VenuePageProps) {
               />
 
               {/* Weddings & Celebrations Section (Specific to Sapphire) */}
-              {venue.slug === "sapphire" && (
+              {false && venue?.slug === "sapphire" && (
                 <div id="ceremonies" className="space-y-6 pt-2 scroll-mt-28">
                   <div>
                     <span className="text-[11px] font-semibold uppercase tracking-[0.22em] text-[#AA8B54] block mb-1">
@@ -777,6 +777,14 @@ export default async function VenueDetailPage({ params }: VenuePageProps) {
                     >
                       Enquire for this Venue
                     </Button>
+                    <a
+                      href="https://razorpay.me/@rocklandhotelsrudrapurprivate"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="w-full inline-flex items-center justify-center gap-2 py-4 px-8 rounded-[6px] bg-[#0E0D35] hover:bg-[#AA8B54] text-white text-xs uppercase tracking-widest font-semibold shadow-md hover:shadow-xl transition-all"
+                    >
+                      <span>Pay Now</span>
+                    </a>
                     <p className="text-[11px] text-[#77766D] text-center font-light">
                       Personalized quote & capacity options within 4 hours
                     </p>

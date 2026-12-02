@@ -110,5 +110,6 @@ export interface CeremonyItem {
   recommendedTime?: string;
   image?: string;
   galleryImages?: string[];
+  heroVideo?: string;
 }
 

@@ -201,7 +201,7 @@ export function TestimonialsSection() {
   const rowTwoItems = [...ROW_TWO_TESTIMONIALS, ...ROW_TWO_TESTIMONIALS];
 
   return (
-    <section className="py-20 sm:py-28 bg-white text-[#0E0D35] relative overflow-hidden border-t border-[#E8E8F0] [contain:paint]">
+    <section className="py-10 sm:py-14 bg-white text-[#0E0D35] relative overflow-hidden border-t border-[#E8E8F0] [contain:paint]">
       <Container>
         <SectionHeading
           eyebrow="GUEST STORIES & EXPERIENCES"
