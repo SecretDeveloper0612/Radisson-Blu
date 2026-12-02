@@ -532,9 +532,9 @@ export const sapphireCeremonies: CeremonyItem[] = [
     href: "/venues/sapphire/ring-ceremony",
     guestCapacity: "150 - 450 Guests",
     recommendedTime: "Evening (6:30 PM - 11:30 PM)",
-    image: "/sapphire-ring/ring-ceremony.jpg",
+    image: "/Sapphire-ring/ring-ceremony.jpg",
     galleryImages: [
-      "/sapphire-ring/ring-ceremony.jpg",
+      "/Sapphire-ring/ring-ceremony.jpg",
     ],
   },
   {
@@ -611,9 +611,9 @@ export const sapphireCeremonies: CeremonyItem[] = [
     href: "/venues/sapphire/cme",
     guestCapacity: "50 - 300 Doctors & Delegates",
     recommendedTime: "Full Day / Weekend Symposium",
-    image: "/sapphire-ring/ring-ceremony.jpg",
+    image: "/Sapphire-ring/ring-ceremony.jpg",
     galleryImages: [
-      "/sapphire-ring/ring-ceremony.jpg",
+      "/Sapphire-ring/ring-ceremony.jpg",
     ],
   },
   {
@@ -735,7 +735,10 @@ export const nh87Events: CeremonyItem[] = [
     href: "/venues/nh-87/conference",
     guestCapacity: "30 - 80 Attendees",
     recommendedTime: "Morning / Full Day Conference",
-    image: "/RBLU PHOTOS/NH-87/1 (2).JPG",
+    image: "/nh87-conference/conference.jpg",
+    galleryImages: [
+      "/nh87-conference/conference.jpg",
+    ],
   },
   {
     id: "nh87-cme",
@@ -877,10 +880,10 @@ export const nh87PoolLawnEvents: CeremonyItem[] = [
     href: "/venues/nh87-pool-lawn/wedding",
     guestCapacity: "200 - 600 Guests",
     recommendedTime: "Evening & Starlit Night (6:00 PM onwards)",
-    image: "/pool-wedding/IMG_8451.JPG",
+    image: "/Pool-Wedding/IMG_8451.JPG",
     galleryImages: [
-      "/pool-wedding/IMG_8451.JPG",
-      "/pool-wedding/IMG_8445.JPG",
+      "/Pool-Wedding/IMG_8451.JPG",
+      "/Pool-Wedding/IMG_8445.JPG",
     ],
   },
   {
@@ -1034,10 +1037,10 @@ export const poolLawnEvents: CeremonyItem[] = [
     href: "/venues/pool-lawn/wedding",
     guestCapacity: "Up to 500 Guests",
     recommendedTime: "Evening Muhurat & Twilight Reception",
-    image: "/pool-wedding/IMG_8451.JPG",
+    image: "/Pool-Wedding/IMG_8451.JPG",
     galleryImages: [
-      "/pool-wedding/IMG_8451.JPG",
-      "/pool-wedding/IMG_8445.JPG",
+      "/Pool-Wedding/IMG_8451.JPG",
+      "/Pool-Wedding/IMG_8445.JPG",
     ],
   },
   {
