@@ -4,7 +4,7 @@ import React, { useState } from "react";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { useSearchParams } from "next/navigation";
-import { Send, AlertCircle, ArrowUpRight } from "lucide-react";
+import { Send, CheckCircle2, AlertCircle, ArrowUpRight } from "lucide-react";
 import { enquiryFormSchema, EnquiryFormData } from "@/lib/validation";
 import { siteConfig } from "@/config/site";
 
@@ -16,12 +16,14 @@ export function EnquiryForm() {
     (initialRoom ? "Room Booking" : "General Enquiry")) as EnquiryFormData["enquiryType"];
 
   const [submissionStatus, setSubmissionStatus] = useState<
-    "idle" | "submitting" | "notice"
+    "idle" | "submitting" | "success" | "error"
   >("idle");
+  const [errorMessage, setErrorMessage] = useState<string | null>(null);
 
   const {
     register,
     handleSubmit,
+    reset,
     formState: { errors },
   } = useForm<EnquiryFormData>({
     resolver: zodResolver(enquiryFormSchema),
@@ -39,16 +41,28 @@ export function EnquiryForm() {
     },
   });
 
-  const onSubmit = async () => {
+  const onSubmit = async (data: EnquiryFormData) => {
     setSubmissionStatus("submitting");
+    setErrorMessage(null);
 
-    // Simulate verified API call or CRM webhook
-    await new Promise((resolve) => setTimeout(resolve, 800));
+    try {
+      const res = await fetch("/api/enquiry", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(data),
+      });
 
-    // Per instruction in Section 11 & Section 20:
-    // "Do not display a fake success message if the enquiry was not actually submitted.
-    // Show a truthful message explaining that the form is not yet connected and provide available direct contact options."
-    setSubmissionStatus("notice");
+      if (!res.ok) {
+        const payload = await res.json().catch(() => ({}));
+        throw new Error(payload.error || "Unable to send enquiry.");
+      }
+
+      setSubmissionStatus("success");
+      reset();
+    } catch (err) {
+      setErrorMessage(err instanceof Error ? err.message : "Unable to send enquiry.");
+      setSubmissionStatus("error");
+    }
   };
 
   return (
@@ -65,19 +79,35 @@ export function EnquiryForm() {
         </p>
       </div>
 
-      {submissionStatus === "notice" ? (
+      {submissionStatus === "success" ? (
         <div className="bg-white text-[#0E0D35] rounded-xl p-6 sm:p-8 border border-[#E8E8F0] shadow-xl space-y-4 animate-in fade-in">
-          <div className="flex items-center gap-3 text-[#AA8B54]">
-            <AlertCircle className="w-6 h-6 shrink-0" />
+          <div className="flex items-center gap-3 text-emerald-600">
+            <CheckCircle2 className="w-6 h-6 shrink-0" />
             <h4 className="font-serif text-xl font-normal text-[#0E0D35]">
-              Direct Connection Required
+              Enquiry Sent Successfully
             </h4>
           </div>
           <p className="text-xs sm:text-sm text-[#5A5A68] font-light leading-relaxed">
-            In accordance with our property policy, customer enquiries require verified backend email or CRM integration. While this gateway is being connected to the property&apos;s corporate portal, we strictly avoid simulating automated email dispatch.
+            Thank you for reaching out. Your enquiry has been sent to our reservations &amp; banqueting team, and we will get back to you shortly.
           </p>
+          <button
+            type="button"
+            onClick={() => setSubmissionStatus("idle")}
+            className="text-xs uppercase tracking-widest text-[#C6A568] hover:underline pt-2 block font-medium"
+          >
+            &larr; Send another enquiry
+          </button>
+        </div>
+      ) : submissionStatus === "error" ? (
+        <div className="bg-white text-[#0E0D35] rounded-xl p-6 sm:p-8 border border-red-200 shadow-xl space-y-4 animate-in fade-in">
+          <div className="flex items-center gap-3 text-red-600">
+            <AlertCircle className="w-6 h-6 shrink-0" />
+            <h4 className="font-serif text-xl font-normal text-[#0E0D35]">
+              Could Not Send Enquiry
+            </h4>
+          </div>
           <p className="text-xs sm:text-sm text-[#5A5A68] font-light leading-relaxed">
-            Please forward your request directly to our team via our official direct lines:
+            {errorMessage || "Something went wrong while sending your enquiry."} Please try again or reach us directly:
           </p>
 
           <div className="bg-[#FAF8F5] p-4 rounded-lg border border-[#E8E8F0] space-y-2.5 text-xs">

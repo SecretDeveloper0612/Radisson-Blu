@@ -548,9 +548,8 @@ export const sapphireCeremonies: CeremonyItem[] = [
     href: "/venues/sapphire/anniversary-ceremony",
     guestCapacity: "80 - 300 Guests",
     recommendedTime: "Evening Celebration",
-    image: "/sapphire-anniversary/DSC05531.JPG",
+    image: "/sapphire-anniversary/af0fd86c-7f7d-4436-a8cd-9140ac164825.jpeg",
     galleryImages: [
-      "/sapphire-anniversary/DSC05531.JPG",
       "/sapphire-anniversary/af0fd86c-7f7d-4436-a8cd-9140ac164825.jpeg",
     ],
   },
