@@ -435,9 +435,8 @@ export const venuesData: VenueItem[] = [
       "A charming European-style cafe and artisanal patisserie celebrating fresh bakes, single-origin coffees, and informal daytime social gatherings.",
     fullDescription:
       "Kumaon Cafe welcomes guests with the aroma of freshly roasted artisan coffees and hand-kneaded oven-fresh breads and pastries. Whether dropping in for a casual business catch-up, an afternoon high tea, or an intimate informal get-together, Kumaon Cafe offers a relaxed, chic atmosphere with delightful sweet and savory specialties.",
-    featuredImage: "/hotel-photos/nh87-dining.jpg",
+    featuredImage: "/RBLU PHOTOS/Restaurent/Restaurant.jpg",
     galleryImages: [
-      "/hotel-photos/nh87-dining.jpg",
       "/RBLU PHOTOS/Restaurent/Restaurant.jpg",
       "/RBLU PHOTOS/Restaurent/Restaurant Breakfast.jpg",
       "/hotel-photos/bakery-shop.jpg",
@@ -510,7 +509,7 @@ export const sapphireCeremonies: CeremonyItem[] = [
     href: "/venues/sapphire/wedding",
     guestCapacity: "Up to 300 Guests",
     recommendedTime: "Full Day / Evening Auspicious Muhurat",
-    heroVideo: "/RADISSON_1DEC_1.mp4",
+    heroVideo: "/Red and Gold Traditional Wedding Invitation Video (1).mp4",
     image: "/sapphire-wedding/0J8A8211.JPG",
     galleryImages: [
       "/sapphire-wedding/0J8A8211.JPG",
@@ -1034,6 +1033,7 @@ export const poolLawnEvents: CeremonyItem[] = [
     href: "/venues/pool-lawn/wedding",
     guestCapacity: "Up to 500 Guests",
     recommendedTime: "Evening Muhurat & Twilight Reception",
+    heroVideo: "/Red and Gold Traditional Wedding Invitation Video (1).mp4",
     image: "/RBLU PHOTOS/Pool Lawn/DSC02811.JPG",
     galleryImages: [
       "/RBLU PHOTOS/Pool Lawn/DSC02811.JPG",
