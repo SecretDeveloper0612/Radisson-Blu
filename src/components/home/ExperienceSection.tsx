@@ -22,7 +22,7 @@ export function ExperienceSection() {
       description:
         "Theatrical live kitchens and regional delicacies at NH 87, complemented by artisanal cocktails.",
       image: "/RBLU PHOTOS/Restaurent/Restaurant.jpg",
-      href: "/venues/nh-87",
+      href: "/venues/kumaon-cafe",
       span: "lg:col-span-4",
     },
     {
