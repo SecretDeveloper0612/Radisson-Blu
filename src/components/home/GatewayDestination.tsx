@@ -14,6 +14,8 @@ import {
   Trees,
   Landmark,
   Waves,
+  ArrowUpRight,
+  MapPin,
 } from "lucide-react";
 import Container from "@/components/ui/Container";
 import Reveal from "@/components/ui/Reveal";
@@ -60,7 +62,8 @@ const destinations: ExcursionItem[] = [
     driveTime: "approx. 1 hr 10 min",
     description:
       "Sacred historic Sikh pilgrimage site associated with Guru Nanak Dev Ji, featuring an expansive serene sarovar, majestic white marble architecture, and nearby reservoir.",
-    image: "https://cdn.tripuntold.com/media/photos/location/2018/10/30/aaff80a9-ca1c-4fd0-bf65-4bc6e8aca3a3.jpg",
+    image:
+      "https://cdn.tripuntold.com/media/photos/location/2018/10/30/aaff80a9-ca1c-4fd0-bf65-4bc6e8aca3a3.jpg",
     typeIcon: "spiritual",
   },
   {
@@ -122,8 +125,7 @@ export function GatewayDestination() {
       setCanScrollLeft(scrollLeft > 10);
       setCanScrollRight(scrollLeft < scrollWidth - clientWidth - 10);
 
-      // Estimate active item based on scroll position
-      const cardWidth = 360; // approximate average card + gap
+      const cardWidth = 350;
       const newActive = Math.round(scrollLeft / cardWidth);
       setActiveItem(Math.min(Math.max(newActive, 0), destinations.length - 1));
     }
@@ -155,61 +157,66 @@ export function GatewayDestination() {
   const getIcon = (type: ExcursionItem["typeIcon"]) => {
     switch (type) {
       case "mountain":
-        return <Mountain className="w-4 h-4 text-[#AA8B54]" />;
+        return <Mountain className="w-3.5 h-3.5 text-[#C6A568]" />;
       case "spiritual":
-        return <Landmark className="w-4 h-4 text-[#AA8B54]" />;
+        return <Landmark className="w-3.5 h-3.5 text-[#C6A568]" />;
       case "lake":
-        return <Waves className="w-4 h-4 text-[#AA8B54]" />;
+        return <Waves className="w-3.5 h-3.5 text-[#C6A568]" />;
       case "nature":
-        return <Trees className="w-4 h-4 text-[#AA8B54]" />;
+        return <Trees className="w-3.5 h-3.5 text-[#C6A568]" />;
       case "business":
-        return <Building2 className="w-4 h-4 text-[#AA8B54]" />;
+        return <Building2 className="w-3.5 h-3.5 text-[#C6A568]" />;
       case "airport":
-        return <Plane className="w-4 h-4 text-[#AA8B54]" />;
+        return <Plane className="w-3.5 h-3.5 text-[#C6A568]" />;
     }
   };
 
   return (
-    <section className="py-10 sm:py-14 bg-white text-[#0E0D35] relative overflow-hidden border-t border-[#E8E8F0]">
+    <section className="py-14 sm:py-20 bg-[#FAF8F5] text-[#0E0D35] relative overflow-hidden border-t border-[#E8E8F0]">
       <Container className="relative z-10">
-        {/* Section Header with Left/Right Navigation Buttons */}
+        {/* Section Header */}
         <Reveal direction="up">
-          <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 sm:mb-14 gap-6">
+          <div className="flex flex-col md:flex-row md:items-end justify-between mb-10 sm:mb-12 gap-6">
             <div className="max-w-2xl space-y-3">
               <span className="text-xs font-semibold uppercase tracking-[0.25em] text-[#AA8B54] flex items-center gap-2">
                 <Compass className="w-4 h-4 text-[#AA8B54]" />
-                PRIME LOCATION & GATEWAY
+                PRIME LOCATION &amp; GATEWAY
               </span>
               <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-normal leading-tight text-[#0E0D35]">
-                The vantage point between commerce & calm.
+                The vantage point between commerce &amp; calm.
               </h2>
               <p className="text-sm sm:text-base text-[#5A5A68] font-light leading-relaxed">
                 Ideally positioned on Nainital Road in Rudrapur, providing effortless connectivity for corporate executives and serving as the scenic threshold to Himalayan retreats.
               </p>
             </div>
 
-            {/* Slider Navigation Buttons */}
+            {/* Slider Navigation Controls */}
             <div className="flex items-center gap-3 shrink-0">
+              <span className="text-xs font-mono text-[#77766D] mr-1 hidden sm:inline">
+                0{activeItem + 1} / 0{destinations.length}
+              </span>
               <button
+                type="button"
                 onClick={() => scroll("left")}
                 disabled={!canScrollLeft}
                 aria-label="Previous destination"
-                className={`w-12 h-12 rounded-full flex items-center justify-center border transition-all duration-300 shadow-sm ${
+                className={`w-11 h-11 rounded-full flex items-center justify-center border transition-all duration-300 ${
                   canScrollLeft
-                    ? "border-[#E8E8F0] bg-white text-[#0E0D35] hover:bg-[#C6A568] hover:text-[#0E0D35] hover:border-[#C6A568] hover:scale-105 active:scale-95 cursor-pointer shadow-md"
-                    : "border-[#E8E8F0]/60 bg-white/60 text-[#5A5A68]/30 cursor-not-allowed opacity-50"
+                    ? "border-[#0E0D35]/20 bg-white text-[#0E0D35] hover:bg-[#0E0D35] hover:text-white hover:scale-105 active:scale-95 cursor-pointer shadow-sm"
+                    : "border-[#E8E8F0] bg-white/60 text-[#5A5A68]/30 cursor-not-allowed"
                 }`}
               >
                 <ChevronLeft className="w-5 h-5" />
               </button>
               <button
+                type="button"
                 onClick={() => scroll("right")}
                 disabled={!canScrollRight}
                 aria-label="Next destination"
-                className={`w-12 h-12 rounded-full flex items-center justify-center border transition-all duration-300 shadow-sm ${
+                className={`w-11 h-11 rounded-full flex items-center justify-center border transition-all duration-300 ${
                   canScrollRight
-                    ? "border-[#E8E8F0] bg-white text-[#0E0D35] hover:bg-[#C6A568] hover:text-[#0E0D35] hover:border-[#C6A568] hover:scale-105 active:scale-95 cursor-pointer shadow-md"
-                    : "border-[#E8E8F0]/60 bg-white/60 text-[#5A5A68]/30 cursor-not-allowed opacity-50"
+                    ? "border-[#0E0D35]/20 bg-white text-[#0E0D35] hover:bg-[#0E0D35] hover:text-white hover:scale-105 active:scale-95 cursor-pointer shadow-sm"
+                    : "border-[#E8E8F0] bg-white/60 text-[#5A5A68]/30 cursor-not-allowed"
                 }`}
               >
                 <ChevronRight className="w-5 h-5" />
@@ -218,91 +225,69 @@ export function GatewayDestination() {
           </div>
         </Reveal>
 
-        {/* Carousel Slider with Floating Arrow Controls & Responsive Track */}
-        <div className="relative group/slider">
-          {/* Floating Left Arrow (Visible on desktop hover) */}
-          {canScrollLeft && (
-            <button
-              onClick={() => scroll("left")}
-              aria-label="Scroll left"
-              className="absolute -left-4 top-1/2 -translate-y-1/2 z-20 w-11 h-11 rounded-full bg-white/95 backdrop-blur-md text-[#0E0D35] border border-[#E8E8F0] shadow-xl items-center justify-center hover:bg-[#C6A568] hover:text-[#0E0D35] hover:border-[#C6A568] transition-all duration-300 hover:scale-110 active:scale-95 hidden lg:flex cursor-pointer"
-            >
-              <ChevronLeft className="w-5 h-5" />
-            </button>
-          )}
-
-          {/* Floating Right Arrow (Visible on desktop hover) */}
-          {canScrollRight && (
-            <button
-              onClick={() => scroll("right")}
-              aria-label="Scroll right"
-              className="absolute -right-4 top-1/2 -translate-y-1/2 z-20 w-11 h-11 rounded-full bg-white/95 backdrop-blur-md text-[#0E0D35] border border-[#E8E8F0] shadow-xl items-center justify-center hover:bg-[#C6A568] hover:text-[#0E0D35] hover:border-[#C6A568] transition-all duration-300 hover:scale-110 active:scale-95 hidden lg:flex cursor-pointer"
-            >
-              <ChevronRight className="w-5 h-5" />
-            </button>
-          )}
-
-          {/* Scrollable Track */}
+        {/* Full-Bleed Editorial Poster Card Slider */}
+        <div className="relative">
           <div
             ref={sliderRef}
-            className="flex gap-6 overflow-x-auto scroll-smooth snap-x snap-mandatory pb-6 pt-2 px-1 no-scrollbar -mx-4 px-4 sm:mx-0 sm:px-1"
+            className="flex gap-5 overflow-x-auto scroll-smooth snap-x snap-mandatory pb-6 pt-1 -mx-4 px-4 sm:mx-0 sm:px-0 no-scrollbar"
             style={{ scrollbarWidth: "none", msOverflowStyle: "none" }}
           >
             {destinations.map((dest, idx) => (
               <div
                 key={dest.id}
                 onMouseEnter={() => setActiveItem(idx)}
-                className={`group relative w-[85vw] max-w-[320px] sm:w-[320px] md:w-[340px] lg:w-[360px] shrink-0 snap-start rounded-2xl overflow-hidden border transition-all duration-500 flex flex-col justify-between shadow-md hover:shadow-2xl hover:-translate-y-1.5 cursor-pointer bg-white ${
-                  activeItem === idx
-                    ? "border-[#0E0D35] shadow-xl"
-                    : "border-[#E8E8F0] hover:border-[#0E0D35]/40"
-                }`}
+                className="group relative w-[82vw] sm:w-[330px] lg:w-[350px] h-[440px] sm:h-[460px] shrink-0 snap-start rounded-2xl overflow-hidden bg-neutral-950 shadow-md hover:shadow-2xl transition-all duration-500 flex flex-col justify-between border border-black/10"
               >
-                {/* Dedicated Top Photo Container */}
-                <div className="relative aspect-[16/10] w-full overflow-hidden bg-slate-900">
-                  <Image
-                    src={dest.image}
-                    alt={dest.name}
-                    fill
-                    sizes="(max-width: 768px) 85vw, 360px"
-                    className="object-cover transition-transform duration-700 group-hover:scale-110"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent pointer-events-none" />
+                {/* Full-Bleed Background Photo */}
+                <Image
+                  src={dest.image}
+                  alt={dest.name}
+                  fill
+                  sizes="(max-width: 640px) 82vw, 350px"
+                  className="object-cover transition-transform duration-700 group-hover:scale-110"
+                />
 
-                  {/* Top floating badges */}
-                  <div className="absolute top-3 left-3 w-8 h-8 rounded-full bg-white/95 backdrop-blur-md border border-[#E8E8F0] flex items-center justify-center shadow-md">
+                {/* Cinematic Gradient Overlay */}
+                <div className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/45 to-black/25 pointer-events-none" />
+
+                {/* Top Floating Bar: Index + Distance */}
+                <div className="relative z-10 p-5 flex items-center justify-between">
+                  <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-black/45 backdrop-blur-md border border-white/15 text-white text-[10px] font-mono tracking-wider">
                     {getIcon(dest.typeIcon)}
+                    <span>0{idx + 1}</span>
                   </div>
-                  <div className="absolute top-3 right-3 text-[10px] font-mono font-bold uppercase tracking-wider text-[#0E0D35] bg-white/95 backdrop-blur-md border border-[#E8E8F0] px-2.5 py-1 rounded-full shadow-md">
-                    {dest.distance}
+
+                  <div className="inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-white/95 backdrop-blur-md text-[#0E0D35] text-[10px] font-mono font-bold uppercase tracking-wider shadow-sm">
+                    <MapPin className="w-3 h-3 text-[#AA8B54]" />
+                    <span>{dest.distance}</span>
                   </div>
                 </div>
 
-                {/* Card Body Content */}
-                <div className="p-5 flex flex-col justify-between flex-1 space-y-3 bg-white">
+                {/* Bottom Glassmorphic Content Panel */}
+                <div className="relative z-10 p-5 sm:p-6 space-y-3">
                   <div className="space-y-1.5">
-                    <span className="text-[10px] uppercase tracking-widest text-[#AA8B54] font-semibold block">
+                    <span className="text-[10px] uppercase tracking-[0.2em] text-[#C6A568] font-semibold block">
                       {dest.category}
                     </span>
-                    <h3 className="font-serif text-lg sm:text-xl font-normal text-[#0E0D35] leading-snug group-hover:text-[#AA8B54] transition-colors line-clamp-2 min-h-[52px] sm:min-h-[56px]">
+                    <h3 className="font-serif text-xl sm:text-2xl font-normal text-white leading-snug group-hover:text-[#C6A568] transition-colors">
                       {dest.name}
                     </h3>
-                    <p className="text-xs text-[#5A5A68] font-light line-clamp-3 leading-relaxed min-h-[48px]">
+                    <p className="text-xs text-white/80 font-light line-clamp-3 leading-relaxed">
                       {dest.description}
                     </p>
                   </div>
 
-                  <div className="pt-3 border-t border-[#E8E8F0] flex items-center justify-between text-[11px] text-[#5A5A68]">
+                  <div className="pt-3 border-t border-white/15 flex items-center justify-between text-[11px] text-white/85">
                     <span className="flex items-center gap-1.5 font-light">
-                      <Car className="w-3.5 h-3.5 text-[#AA8B54]" />
+                      <Car className="w-3.5 h-3.5 text-[#C6A568]" />
                       {dest.driveTime}
                     </span>
                     <Link
                       href={`/contact?enquiryType=Excursions&destination=${encodeURIComponent(dest.name)}`}
-                      className="text-[#0E0D35] group-hover:text-[#AA8B54] text-xs font-semibold flex items-center gap-0.5 transition-colors group-hover:underline"
+                      className="inline-flex items-center gap-1 px-3.5 py-1.5 rounded-full bg-[#C6A568] hover:bg-[#d6b77d] text-[#0E0D35] text-[11px] font-semibold uppercase tracking-wider transition-all group-hover:scale-105"
                     >
                       <span>Explore</span>
-                      <ChevronRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-1" />
+                      <ArrowUpRight className="w-3.5 h-3.5" />
                     </Link>
                   </div>
                 </div>
@@ -310,11 +295,12 @@ export function GatewayDestination() {
             ))}
           </div>
 
-          {/* Dots / Carousel Progress Indicator */}
-          <div className="flex items-center justify-center gap-2 pt-4">
+          {/* Progress Dots */}
+          <div className="flex items-center justify-center gap-2 pt-3">
             {destinations.map((_, i) => (
               <button
                 key={i}
+                type="button"
                 onClick={() => {
                   if (sliderRef.current) {
                     const card = sliderRef.current.children[i] as HTMLElement;
@@ -327,7 +313,7 @@ export function GatewayDestination() {
                 className={`h-1.5 rounded-full transition-all duration-300 cursor-pointer ${
                   activeItem === i
                     ? "w-8 bg-[#C6A568]"
-                    : "w-2 bg-[#E8E8F0] hover:bg-[#AA8B54]/60"
+                    : "w-2 bg-[#0E0D35]/15 hover:bg-[#AA8B54]/60"
                 }`}
               />
             ))}
@@ -335,8 +321,8 @@ export function GatewayDestination() {
         </div>
 
         {/* Airport Transfer & Concierge Strip */}
-        <Reveal direction="up" delayMs={300}>
-          <div className="mt-14 bg-[#FAF8F5] rounded-2xl border border-[#E8E8F0] p-6 sm:p-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 shadow-lg">
+        <Reveal direction="up" delayMs={200}>
+          <div className="mt-12 bg-white rounded-2xl border border-[#E8E8F0] p-6 sm:p-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 shadow-sm">
             <div className="space-y-1.5 max-w-2xl">
               <span className="text-[10px] font-semibold uppercase tracking-widest text-[#AA8B54] block">
                 COMPLIMENTARY CHAUFFEUR SERVICES
@@ -351,10 +337,10 @@ export function GatewayDestination() {
 
             <Link
               href="/contact?enquiryType=Airport+Transfer"
-              className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-widest bg-[#C6A568] hover:bg-[#b59457] text-[#0E0D35] px-6 py-3 rounded-lg transition-all duration-300 hover:scale-105 shrink-0 shadow-md"
+              className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-widest bg-[#0E0D35] hover:bg-[#C6A568] text-white hover:text-[#0E0D35] px-6 py-3.5 rounded-lg transition-all duration-300 hover:scale-105 shrink-0 shadow-md"
             >
               <span>Arrange Concierge Ride</span>
-              <Car className="w-4 h-4 text-[#0E0D35]" />
+              <Car className="w-4 h-4" />
             </Link>
           </div>
         </Reveal>
