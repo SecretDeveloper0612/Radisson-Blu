@@ -18,15 +18,6 @@ export function ExperienceSection() {
     },
     {
       index: "02",
-      category: "ACCOMMODATIONS",
-      title: "Rooms & Suites",
-      description:
-        "Calm, thoughtfully appointed sanctuaries tailored for restorative rest and corporate focus.",
-      image: "/hotel-photos/room-suite.jpg",
-      href: "/rooms",
-    },
-    {
-      index: "03",
       category: "GASTRONOMY",
       title: "Signature Dining",
       description:
@@ -114,7 +105,7 @@ export function ExperienceSection() {
               >
                 <Link
                   href={item.href}
-                  className="group relative flex flex-col justify-between overflow-hidden rounded-2xl border border-[#E8E8F0] bg-neutral-950 min-h-[250px] lg:min-h-[258px] h-full p-6 shadow-md hover:shadow-xl transition-all duration-500"
+                  className="group relative flex flex-col justify-between overflow-hidden rounded-2xl border border-[#E8E8F0] bg-neutral-950 min-h-[420px] lg:min-h-[540px] h-full p-6 shadow-md hover:shadow-xl transition-all duration-500"
                 >
                   <Image
                     src={item.image}
