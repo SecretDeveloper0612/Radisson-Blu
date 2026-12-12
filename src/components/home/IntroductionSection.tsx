@@ -15,7 +15,7 @@ export function IntroductionSection() {
             <Reveal direction="right">
               <div className="relative aspect-[16/11] sm:aspect-[4/3] w-full rounded-2xl overflow-hidden shadow-2xl border border-[#E4DED2] group">
                 <Image
-                  src="/hotel-photos/facade-morning.jpg"
+                  src="/hotel-photos/banquet-lawn-hero.jpg"
                   alt="Radisson Hotel Rudrapur hospitality and grand facade"
                   fill
                   sizes="(max-width: 1024px) 100vw, 50vw"
@@ -33,7 +33,7 @@ export function IntroductionSection() {
                   THE RADISSON EXPERIENCE
                 </span>
                 <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl text-[#0E0D35] leading-[1.18] font-normal">
-                  More than a stay. An experience to remember.
+                  More than a banquet. An experience to remember.
                 </h2>
               </div>
             </Reveal>
@@ -49,7 +49,7 @@ Celebrate life's most special moments at one of Rudrapur's finest wedding destin
               <p className="text-[16px] text-[#77766D] leading-relaxed font-light">
                 From seamless business meetings and corporate gatherings to lavish weddings and social events, every occasion is elevated with personalised service and attention to detail. Explore the natural beauty surrounding Rudrapur, from lush green forests to exciting jungle safaris.
 
-At Radisson Blu Hotel, Rudrapur, every stay is an experience of luxury, every celebration becomes a cherished memory, and Perfect  Wedding Destination
+At Radisson Blu Hotel, Rudrapur, every celebration is an experience of luxury, every gathering becomes a cherished memory, and the Perfect Wedding Destination
               </p>
             </Reveal>
           </div>

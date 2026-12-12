@@ -205,7 +205,7 @@ export function TestimonialsSection() {
       <Container>
         <SectionHeading
           eyebrow="GUEST STORIES & EXPERIENCES"
-          title="Warm words from cherished stays."
+          title="Warm words from cherished celebrations."
           description="Read genuine memories and experiences shared by global business leaders, wedding couples, culinary explorers, and leisure vacationers."
           align="center"
           className="mb-12 sm:mb-16"

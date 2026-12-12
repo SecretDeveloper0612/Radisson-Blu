@@ -53,7 +53,7 @@ export function HeroSection() {
 
           {/* Headline */}
           <h1 className="font-serif text-3xl xs:text-4xl sm:text-6xl md:text-7xl lg:text-[5.25rem] text-[#F7F4EC] font-normal leading-[1.12] sm:leading-[1.06] tracking-tight drop-shadow-md">
-            A stay, beautifully reimagined.
+            Celebrations, beautifully reimagined.
           </h1>
 
           {/* Supporting Copy */}
@@ -63,7 +63,7 @@ export function HeroSection() {
 
           {/* Category Tagline */}
           <div className="pt-1 text-[11px] sm:text-xs md:text-sm uppercase tracking-[0.22em] sm:tracking-[0.25em] text-[#C6A568]/95 font-medium flex flex-wrap items-center gap-1.5 sm:gap-2">
-            <span>STAY</span>
+            <span>BANQUET</span>
             <span className="text-[#C6A568]/50">&bull;</span>
             <span>DINE</span>
             <span className="text-[#C6A568]/50">&bull;</span>
@@ -100,7 +100,7 @@ export function HeroSection() {
                 href="/contact?enquiryType=Room+Booking"
                 className="w-full sm:w-auto px-6 sm:px-8 py-3.5 sm:py-4 rounded-xl text-xs sm:text-xs uppercase tracking-widest font-semibold shadow-lg hover:shadow-xl transition-all active:scale-[0.98]"
               >
-                Book Your Stay
+                Book Your Banquet
               </Button>
 
               <Button

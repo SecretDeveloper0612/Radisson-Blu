@@ -39,7 +39,7 @@ export function AboutPreview() {
                   A place to arrive. A place to belong.
                 </h2>
                 <p className="text-[#5A5A68] text-base sm:text-lg font-light leading-relaxed pt-2">
-                  At Radisson Hotel Rudrapur, every touchpoint is intentionally curated to make your stay effortless, productive, and memorable.
+                  At Radisson Hotel Rudrapur, every touchpoint is intentionally curated to make your celebration effortless, productive, and memorable.
                 </p>
               </div>
             </Reveal>

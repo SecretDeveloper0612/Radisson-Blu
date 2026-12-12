@@ -100,13 +100,14 @@ const popularDestinations = [
       "Sprawling freshwater lake with an iconic central island, water sports, and scenic hillside nature walking promenades.",
   },
   {
-    name: "Pantnagar Airport (PGH)",
-    category: "Regional Aviation Hub",
-    distance: "14 km",
-    duration: "Approx. 20 min",
-    image: "/attractions/pantnagar-airport.jpg",
+    name: "Jim Corbett National Park (Ramnagar)",
+    category: "Wildlife & Safari Sanctuary",
+    distance: "108 km",
+    duration: "Approx. 2 hr 45 min",
+    image:
+      "https://images.unsplash.com/photo-1549366021-9f761d450615?auto=format&fit=crop&w=1200&q=80",
     description:
-      "The primary air gateway to Kumaon with scheduled direct flights to Delhi, Dehradun, and regional business centers.",
+      "India's oldest national park, home to the majestic Bengal tiger, wild Asian elephants, and hundreds of bird species amidst dense sal forests.",
   },
   {
     name: "SIDCUL Industrial Belt",

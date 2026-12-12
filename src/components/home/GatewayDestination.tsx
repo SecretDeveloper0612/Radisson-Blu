@@ -100,17 +100,6 @@ const destinations: ExcursionItem[] = [
     image: "/attractions/sidcul.jpg",
     typeIcon: "business",
   },
-  {
-    id: "airport",
-    name: "Pantnagar Airport (PGH)",
-    category: "Regional Aviation Gateway",
-    distance: "13 km",
-    driveTime: "approx. 18 min",
-    description:
-      "Direct commercial flights connecting Uttarakhand with New Delhi, Dehradun, and Northern regional capitals with private chauffeur transfers.",
-    image: "/attractions/pantnagar-airport.jpg",
-    typeIcon: "airport",
-  },
 ];
 
 export function GatewayDestination() {

@@ -30,11 +30,11 @@ export function FinalCTA() {
           </span>
 
           <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-normal leading-[1.14] text-[#0E0D35]">
-            Make your next stay memorable.
+            Make your next celebration memorable.
           </h2>
 
           <p className="text-sm sm:text-base text-[#5A5A68] font-light leading-relaxed max-w-2xl mx-auto">
-            Plan a relaxing stay, discover our dining experiences, or find a space for your next gathering in Rudrapur.
+            Plan a grand banquet, discover our dining experiences, or find a space for your next gathering in Rudrapur.
           </p>
 
           <div className="pt-2 flex flex-col sm:flex-row items-center justify-center gap-3.5">
@@ -50,7 +50,7 @@ export function FinalCTA() {
                 }
               }}
             >
-              Book Your Stay
+              Book Your Banquet
             </Button>
 
             <Link
@@ -93,7 +93,7 @@ export function FinalCTA() {
         >
           <div className="bg-white border border-[#E8E8F0] text-[#0E0D35] rounded-xl max-w-md w-full p-6 sm:p-7 shadow-2xl relative">
             <h3 className="font-serif text-2xl text-[#0E0D35] mb-2">
-              Book Your Stay
+              Book Your Banquet
             </h3>
             <p className="text-[#5A5A68] text-xs sm:text-sm leading-relaxed mb-5 font-light">
               Online reservations for Radisson Hotel Rudrapur are being finalized with central reservation systems.

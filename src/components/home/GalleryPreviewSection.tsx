@@ -22,9 +22,9 @@ const galleryPhotos = [
     label: "Signature Dining",
   },
   {
-    src: "/hotel-photos/room-suite.jpg",
-    alt: "Luxury Rooms & Suites",
-    label: "Rooms & Suites",
+    src: "/hotel-photos/k2-bar-lounge.jpg",
+    alt: "K2 Bar & Lounge",
+    label: "K2 Bar & Lounge",
   },
   {
     src: "/sapphire-wedding/0J8A8211.JPG",
