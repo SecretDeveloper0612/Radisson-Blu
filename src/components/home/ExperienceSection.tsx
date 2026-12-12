@@ -16,18 +16,9 @@ export function ExperienceSection() {
       image: "/hotel-photos/celebrations-events-poolside.jpg",
       href: "/venues",
     },
-    {
-      index: "02",
-      category: "GASTRONOMY",
-      title: "Signature Dining",
-      description:
-        "Theatrical live kitchens and regional delicacies at Kumaon Cafe, complemented by artisanal cocktails.",
-      image: "/RBLU PHOTOS/Restaurent/Restaurant.jpg",
-      href: "/venues/kumaon-cafe",
-    },
   ];
 
-  const [featured, ...secondary] = experiences;
+  const [featured] = experiences;
 
   return (
     <section className="py-14 sm:py-20 bg-white text-[#0E0D35] overflow-hidden border-t border-[#E8E8F0]">
@@ -53,10 +44,10 @@ export function ExperienceSection() {
           </div>
         </Reveal>
 
-        {/* Asymmetric Editorial Bento Grid */}
+        {/* Featured Showcase */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
-          {/* Featured Large Left Card */}
-          <div className="lg:col-span-7">
+          {/* Featured Full-Width Card */}
+          <div className="lg:col-span-12">
             <Reveal direction="up" delayMs={100} className="h-full">
               <Link
                 href={featured.href}
@@ -92,50 +83,6 @@ export function ExperienceSection() {
                 </div>
               </Link>
             </Reveal>
-          </div>
-
-          {/* Right Stacked Column */}
-          <div className="lg:col-span-5 flex flex-col gap-6">
-            {secondary.map((item, idx) => (
-              <Reveal
-                key={item.index}
-                direction="up"
-                delayMs={(idx + 2) * 120}
-                className="flex-1"
-              >
-                <Link
-                  href={item.href}
-                  className="group relative flex flex-col justify-between overflow-hidden rounded-2xl border border-[#E8E8F0] bg-neutral-950 min-h-[420px] lg:min-h-[540px] h-full p-6 shadow-md hover:shadow-xl transition-all duration-500"
-                >
-                  <Image
-                    src={item.image}
-                    alt={item.title}
-                    fill
-                    sizes="(max-width: 1024px) 100vw, 42vw"
-                    className="object-cover transition-transform duration-700 group-hover:scale-105"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-black/15 pointer-events-none" />
-
-                  <div className="relative z-10 flex items-center justify-between">
-                    <span className="px-3 py-1 rounded-full bg-black/45 backdrop-blur-md border border-white/15 text-[10px] font-mono tracking-widest text-[#C6A568] uppercase">
-                      {item.index} &bull; {item.category}
-                    </span>
-                    <span className="w-9 h-9 rounded-full bg-white/95 text-[#0E0D35] flex items-center justify-center shadow-md transition-transform duration-300 group-hover:bg-[#C6A568] group-hover:scale-110">
-                      <ArrowUpRight className="w-4 h-4" />
-                    </span>
-                  </div>
-
-                  <div className="relative z-10 space-y-1.5">
-                    <h3 className="font-serif text-2xl sm:text-[26px] font-normal text-white group-hover:text-[#C6A568] transition-colors">
-                      {item.title}
-                    </h3>
-                    <p className="text-xs text-white/80 font-light line-clamp-2 leading-relaxed">
-                      {item.description}
-                    </p>
-                  </div>
-                </Link>
-              </Reveal>
-            ))}
           </div>
         </div>
       </Container>

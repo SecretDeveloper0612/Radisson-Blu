@@ -17,14 +17,14 @@ const galleryPhotos = [
     label: "Pool Lawn",
   },
   {
-    src: "/RBLU PHOTOS/Restaurent/Restaurant.jpg",
-    alt: "Kumaon Cafe Signature Dining",
-    label: "Signature Dining",
+    src: "/hotel-photos/grand-stage-decor.jpg",
+    alt: "Grand Stage & Floral Decor",
+    label: "Grand Stage & Decor",
   },
   {
-    src: "/hotel-photos/k2-bar-lounge.jpg",
-    alt: "K2 Bar & Lounge",
-    label: "K2 Bar & Lounge",
+    src: "/hotel-photos/birthday-celebration-hall.jpg",
+    alt: "Birthday & Social Celebrations",
+    label: "Birthday & Socials",
   },
   {
     src: "/sapphire-wedding/0J8A8211.JPG",
