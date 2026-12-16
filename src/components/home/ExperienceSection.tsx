@@ -13,7 +13,7 @@ export function ExperienceSection() {
       title: "Celebrations & Events",
       description:
         "Regal ballrooms, lush manicured lawns, and executive meeting rooms for gatherings of all scales.",
-      image: "/hotel-photos/celebrations-events-poolside.jpg",
+      image: "/hotel-photos/celebrations-events-poolside-v2.jpg",
       href: "/venues",
     },
   ];
