@@ -34,7 +34,7 @@ export default function VenuesPage() {
       <section className="relative min-h-[75vh] sm:min-h-[82vh] flex items-center justify-center overflow-hidden bg-neutral-950">
         <div className="absolute inset-0 z-0">
           <Image
-            src="/RBLU PHOTOS/Sapphire/Banquet Cluster.jpg"
+            src="/hotel-photos/venues-collection-hero.jpg"
             alt="Radisson Hotel Rudrapur banquet and event spaces"
             fill
             priority

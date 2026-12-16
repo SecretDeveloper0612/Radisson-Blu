@@ -89,7 +89,7 @@ export const venuesData: VenueItem[] = [
       "An upscale all-day dining restaurant and vibrant lounge inspired by the historic highway corridor, presenting theatrical open kitchens and artisanal culinary craft.",
     fullDescription:
       "Named after the highway connecting the plains to the Kumaon hills, NH 87 celebrates regional culinary treasures alongside international fine dining classics. Guests experience interactive live cooking stations, wood-fired hearth delicacies, and an ambient cocktail bar perfect for family lunches, business dinners, and casual evening gatherings.",
-    featuredImage: "/RBLU PHOTOS/NH-87/1 (1).JPG",
+    featuredImage: "/RBLU PHOTOS/NH-87/1 (4).JPG",
     galleryImages: [
       "/RBLU PHOTOS/NH-87/1 (1).JPG",
       "/RBLU PHOTOS/NH-87/1 (2).JPG",
@@ -128,7 +128,7 @@ export const venuesData: VenueItem[] = [
       "A picturesque manicured open-air lawn framed by the serene swimming pool and lush palm landscaping, ideal for evening sangeet ceremonies, poolside cocktails, and wedding receptions.",
     fullDescription:
       "Pool lawn offers an exquisite natural setting beneath starlit skies. Overlooking the azure hotel pool with illuminated landscaping and manicured greens, it creates an unforgettable backdrop for sundowner cocktail parties, romantic reception dinners, and grand wedding ceremonies.",
-    featuredImage: "/hotel-photos/facade-pool.jpg",
+    featuredImage: "/hotel-photos/pool-lawn-featured.jpg",
     galleryImages: [
       "/hotel-photos/facade-pool.jpg",
       "/hotel-photos/swimming-pool.jpg",
@@ -211,7 +211,7 @@ export const venuesData: VenueItem[] = [
       "The ultimate grand banquet combination connecting Sapphire Hall with the Vyah Ballroom complex, offering unmatched scale for 1,200+ guests.",
     fullDescription:
       "Combining the architectural grandeur of Sapphire with the expansive scale of the Vyah Ballroom, this unified mega-venue caters to high-profile destination weddings, state summits, national corporate conventions, and premier industrial expositions. Featuring dual pre-function zones, grand entrances, and simultaneous multi-hall banquet capabilities.",
-    featuredImage: "/RBLU PHOTOS/Sapphire/Banquet Cluster.jpg",
+    featuredImage: "/hotel-photos/sapphire-vyah-featured.jpg",
     galleryImages: [
       "/RBLU PHOTOS/Sapphire/Banquet Cluster.jpg",
       "/hotel-photos/concord-hall.jpg",
@@ -247,7 +247,7 @@ export const venuesData: VenueItem[] = [
       "An enchanting hybrid space connecting the indoor culinary lounge of NH87 directly with the open-air starlit Pool Lawn for seamless cocktail parties and receptions.",
     fullDescription:
       "Experience the best of both worlds by pairing NH87's vibrant indoor dining atmosphere and live interactive culinary kitchens with the serene starlit open-air ambiance of the Pool Lawn. Guests can effortlessly move between air-conditioned lounge comfort and breezy poolside celebrations, making it the top choice for sangeet nights, sundowners, and celebratory receptions.",
-    featuredImage: "/hotel-photos/facade-pool.jpg",
+    featuredImage: "/hotel-photos/nh87-pool-lawn-featured.jpg",
     galleryImages: [
       "/hotel-photos/facade-pool.jpg",
       "/RBLU PHOTOS/NH-87/1 (1).JPG",

@@ -17,23 +17,15 @@ export function HeroSection() {
   return (
     <div className="relative min-h-[85dvh] sm:min-h-[88vh] w-full flex items-center justify-center overflow-hidden bg-black">
       {/* Background Video with Cinematic Overlay */}
-      <div className="absolute inset-0 z-0 overflow-hidden">
+      <div className="absolute inset-0 z-0 overflow-hidden pointer-events-none">
         <video
           autoPlay
           loop
           muted
           playsInline
-          // poster="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=2400&q=85"
           className="absolute inset-0 w-full h-full object-cover object-center scale-105"
         >
-          <source
-            src="/Neha%20%26%20Karan%20_%20Indian%20Wedding%20Teaser%202025_1080p.mp4"
-            type="video/mp4"
-          />
-          <source
-            src="/hero-wedding-teaser.mp4"
-            type="video/mp4"
-          />
+          <source src="/hero-video.mp4" type="video/mp4" />
         </video>
         {/* Lighter subtle gradient masks for crystal clear video visibility with text legibility */}
         <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-black/10 to-black/20" />
