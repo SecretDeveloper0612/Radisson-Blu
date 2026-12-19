@@ -90,15 +90,37 @@ const destinations: ExcursionItem[] = [
     typeIcon: "nature",
   },
   {
-    id: "sidcul",
-    name: "Integrated Industrial Estate SIDCUL",
-    category: "Corporate & Manufacturing Hub",
-    distance: "2.5 km",
-    driveTime: "approx. 6 min",
+    id: "sattal",
+    name: "Sattal (Seven Lakes)",
+    category: "Pre-Wedding Photoshoot Spot",
+    distance: "68 km",
+    driveTime: "approx. 2 hr 10 min",
     description:
-      "Uttarakhand's foremost industrial corridor located directly across from the hotel, housing leading multinational automotive, FMCG, and tech giants.",
-    image: "/attractions/sidcul.jpg",
-    typeIcon: "business",
+      "Seven interconnected freshwater lakes framed by dense oak and pine forests—an idyllic, tranquil canvas for romantic pre-wedding portraits.",
+    image: "/hotel-photos/bhimtal-lake.jpg",
+    typeIcon: "lake",
+  },
+  {
+    id: "naukuchiatal",
+    name: "Naukuchiatal (Nine-Cornered Lake)",
+    category: "Scenic Lakeside Backdrop",
+    distance: "71 km",
+    driveTime: "approx. 2 hr 15 min",
+    description:
+      "Misty mountain waters, wooden boat piers, and blooming lotus coves creating timeless golden-hour frames for couples.",
+    image: "/attractions/nainital.webp",
+    typeIcon: "mountain",
+  },
+  {
+    id: "pantnagar-garden",
+    name: "Pantnagar Botanical Gardens",
+    category: "Lush Heritage Photoshoot",
+    distance: "14 km",
+    driveTime: "approx. 20 min",
+    description:
+      "Expansive tree-lined boulevards, manicured lawns, and serene green avenues perfect for classic outdoor couple shoots just minutes away.",
+    image: "/RBLU PHOTOS/Hotel outside Pics/Lawn and Pool.jpg",
+    typeIcon: "nature",
   },
 ];
 
@@ -169,13 +191,13 @@ export function GatewayDestination() {
             <div className="max-w-2xl space-y-3">
               <span className="text-xs font-semibold uppercase tracking-[0.25em] text-[#AA8B54] flex items-center gap-2">
                 <Compass className="w-4 h-4 text-[#AA8B54]" />
-                PRIME LOCATION &amp; GATEWAY
+                PRE-WEDDING PHOTOSHOOT &amp; PRIME LOCATION
               </span>
               <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-normal leading-tight text-[#0E0D35]">
-                The vantage point between commerce &amp; calm.
+                A picture-perfect destination for your love story.
               </h2>
               <p className="text-sm sm:text-base text-[#5A5A68] font-light leading-relaxed">
-                Ideally positioned on Nainital Road in Rudrapur, providing effortless connectivity for corporate executives and serving as the scenic threshold to Himalayan retreats.
+                Set against the scenic surroundings of Nainital Road, Rudrapur, Radisson Blu offers an elegant and picturesque setting for pre-wedding photoshoots. With beautiful backdrops, stylish architecture, and a touch of luxury, create timeless memories and capture every special moment of your journey together.
               </p>
             </div>
 
@@ -308,31 +330,6 @@ export function GatewayDestination() {
             ))}
           </div>
         </div>
-
-        {/* Airport Transfer & Concierge Strip */}
-        <Reveal direction="up" delayMs={200}>
-          <div className="mt-12 bg-white rounded-2xl border border-[#E8E8F0] p-6 sm:p-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 shadow-sm">
-            <div className="space-y-1.5 max-w-2xl">
-              <span className="text-[10px] font-semibold uppercase tracking-widest text-[#AA8B54] block">
-                COMPLIMENTARY CHAUFFEUR SERVICES
-              </span>
-              <h4 className="font-serif text-xl sm:text-2xl text-[#0E0D35] font-normal">
-                Need luxury airport or corporate transit?
-              </h4>
-              <p className="text-xs sm:text-sm text-[#5A5A68] font-light">
-                Our 24-hour concierge coordinates seamless executive airport pickups from Pantnagar Airport and bespoke day-trips to Nainital, Kainchi Dham, Bhimtal, and Corbett.
-              </p>
-            </div>
-
-            <Link
-              href="/contact?enquiryType=Airport+Transfer"
-              className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-widest bg-[#0E0D35] hover:bg-[#C6A568] text-white hover:text-[#0E0D35] px-6 py-3.5 rounded-lg transition-all duration-300 hover:scale-105 shrink-0 shadow-md"
-            >
-              <span>Arrange Concierge Ride</span>
-              <Car className="w-4 h-4" />
-            </Link>
-          </div>
-        </Reveal>
       </Container>
     </section>
   );

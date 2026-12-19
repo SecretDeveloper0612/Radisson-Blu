@@ -50,7 +50,7 @@ export function FinalCTA() {
                 }
               }}
             >
-              Book Your Banquet
+              Book Your Venue
             </Button>
 
             <Link
@@ -93,7 +93,7 @@ export function FinalCTA() {
         >
           <div className="bg-white border border-[#E8E8F0] text-[#0E0D35] rounded-xl max-w-md w-full p-6 sm:p-7 shadow-2xl relative">
             <h3 className="font-serif text-2xl text-[#0E0D35] mb-2">
-              Book Your Banquet
+              Book Your Venue
             </h3>
             <p className="text-[#5A5A68] text-xs sm:text-sm leading-relaxed mb-5 font-light">
               Online reservations for Radisson Hotel Rudrapur are being finalized with central reservation systems.

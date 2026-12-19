@@ -47,8 +47,8 @@ const sanctuaries: SanctuaryPillar[] = [
   {
     id: "pool",
     name: "Azure Open-Air Swimming Pool",
-    shortLabel: "Lap Pool & Deck",
-    categoryTag: "AQUATIC REJUVENATION",
+    shortLabel: "Swimming Pool & Deck",
+    categoryTag: "REFRESH. RELAX. REJUVENATE.",
     subtitle: "Temperature-Controlled Heated Waters & Sunken Cabanas",
     narrative:
       "Temperature-controlled crystal waters embraced by palm courtyards and sunken shaded cabanas for morning laps or quiet relaxation.",
@@ -77,7 +77,7 @@ const sanctuaries: SanctuaryPillar[] = [
     id: "spa",
     name: "Svaastha Ayurvedic Spa & Wellness",
     shortLabel: "Ayurvedic Spa",
-    categoryTag: "HOLISTIC HEALING",
+    categoryTag: "RELAXATION & HOLISTIC HEALING",
     subtitle: "Ancient Vedic Therapies & Botanical Herbal Oils",
     narrative:
       "Authentic Abhyanga body therapies, warm herbal poultices, and cedarwood steam baths to melt stress and restore vitality.",
@@ -110,8 +110,8 @@ const sanctuaries: SanctuaryPillar[] = [
   {
     id: "jacuzzi",
     name: "Whirlpool Hydrotherapy Jacuzzi",
-    shortLabel: "Hydro Jacuzzi",
-    categoryTag: "HYDROTHERAPY SANCTUARY",
+    shortLabel: "Hydrotherapy Jacuzzi",
+    categoryTag: "SOAK. UNWIND. RESTORE.",
     subtitle: "Contoured Warm Hydro-Jets & Natural Slate Decompression",
     narrative:
       "Warm multi-jet water massage lined with natural slate to release deep tissue knots and stimulate circulation after events.",
@@ -139,8 +139,8 @@ const sanctuaries: SanctuaryPillar[] = [
   {
     id: "fitness",
     name: "Equinox Fitness Center & Salon",
-    shortLabel: "Fitness & Salon",
-    categoryTag: "VITALITY & GROOMING",
+    shortLabel: "24/7 Fitness Centre",
+    categoryTag: "ENERGY. STRENGTH. WELLNESS.",
     subtitle: "24/7 Technogym Cardio, Strength Studio & Styling",
     narrative:
       "Round-the-clock Technogym cardio and strength conditioning, accompanied by a full-service bridal and grooming salon.",
@@ -214,18 +214,22 @@ export function WellnessRecreation() {
         {/* Editorial Section Header */}
         <Reveal direction="up">
           <div className="max-w-3xl mx-auto text-center mb-12 sm:mb-16 space-y-4">
-            <div className="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white border border-[#E8E8F0] shadow-xs">
+            <div className="inline-flex flex-col sm:flex-row items-center gap-1.5 sm:gap-2.5 px-4 py-1.5 rounded-full bg-white border border-[#E8E8F0] shadow-xs">
+              <span className="text-[11px] font-semibold uppercase tracking-[0.22em] text-[#0E0D35]">
+                TIRED? UNWIND, RELAX &amp; RECHARGE
+              </span>
+              <span className="hidden sm:inline text-[#C6A568]">&bull;</span>
               <span className="text-[11px] font-semibold uppercase tracking-[0.25em] text-[#AA8B54]">
-                VYAH WELLNESS & SANCTUARY
+                VYAH WELLNESS &amp; SANCTUARY
               </span>
             </div>
 
             <h2 className="font-serif text-3xl sm:text-5xl lg:text-[3.25rem] font-normal text-[#0E0D35] leading-[1.18] tracking-tight">
-              Restorative harmony for body & soul.
+              Escape the everyday. Embrace complete rejuvenation.
             </h2>
 
-            <p className="text-[#5A5A68] text-sm sm:text-base font-light leading-relaxed max-w-xl mx-auto pt-1">
-              Ayurvedic healing, temperature-controlled open pool, hydrotherapy jacuzzi, and 24/7 Technogym conditioning.
+            <p className="text-[#5A5A68] text-sm sm:text-base font-light leading-relaxed max-w-2xl mx-auto pt-1">
+              Feeling tired? Take a break from your busy schedule and rediscover relaxation at Vyah Wellness &amp; Sanctuary. Refresh your senses with a temperature-controlled swimming pool, unwind with soothing Ayurvedic spa therapies, enjoy a rejuvenating hydrotherapy jacuzzi, or energise yourself at our 24/7 Technogym fitness centre.
             </p>
           </div>
         </Reveal>

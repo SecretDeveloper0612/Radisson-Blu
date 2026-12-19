@@ -92,7 +92,7 @@ export function HeroSection() {
                 href="/contact?enquiryType=Room+Booking"
                 className="w-full sm:w-auto px-6 sm:px-8 py-3.5 sm:py-4 rounded-xl text-xs sm:text-xs uppercase tracking-widest font-semibold shadow-lg hover:shadow-xl transition-all active:scale-[0.98]"
               >
-                Book Your Banquet
+                Book Your Venue
               </Button>
 
               <Button
