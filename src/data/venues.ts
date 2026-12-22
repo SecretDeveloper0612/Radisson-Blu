@@ -495,6 +495,42 @@ export const venuesData: VenueItem[] = [
       "VIP hospitality service with dedicated mixologists",
     ],
   },
+  {
+    id: "venue-game-zone",
+    slug: "game-zone",
+    name: "Game Zone",
+    category: "Entertainment",
+    tagline: "Indoor recreation lounge, arcade games & family fun",
+    description:
+      "A lively indoor entertainment hub featuring classic table games, billiards, arcade stations, and engaging activities for guests of all ages.",
+    fullDescription:
+      "Designed for relaxed afternoons, family bonding, and fun-filled event breaks, the Game Zone at Radisson Blu Hotel Rudrapur brings together indoor recreation and modern comfort. Whether you are winding down after a conference, keeping younger guests entertained during wedding festivities, or challenging friends to a friendly match, the Game Zone offers an inviting space for every age group.",
+    featuredImage:
+      "https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=1600&q=80",
+    galleryImages: [
+      "https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=1600&q=80",
+      "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=1600&q=80",
+      "https://images.unsplash.com/photo-1577741314755-048d8525d31e?auto=format&fit=crop&w=1600&q=80",
+    ],
+    specs: {
+      capacity: "Up to 40 Guests",
+      area: "Approx. 1,400 sq.ft.",
+      catering: "Snacks, Refreshments & Mocktail Service on Request",
+      setupStyles: ["Arcade & Table Games", "Lounge Seating", "Private Group Bookings"],
+    },
+    highlights: [
+      "Billiards, table tennis, foosball, and classic board games",
+      "Curated indoor arcade stations for kids, teens, and adults",
+      "Comfortable spectator lounge seating with climate control",
+      "Ideal breakout space during weddings, birthdays, and corporate retreats",
+    ],
+    features: [
+      "Dedicated recreation attendants for game assistance",
+      "Safe, family-friendly indoor environment",
+      "Optional snack & beverage service from the hotel kitchen",
+      "Available for private birthday or group game sessions",
+    ],
+  },
 ];
 
 export const sapphireCeremonies: CeremonyItem[] = [

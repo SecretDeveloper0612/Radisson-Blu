@@ -295,17 +295,17 @@ export function Header() {
                     {/* Venues Mega Dropdown Menu */}
                     <div
                       className={cn(
-                        "absolute top-full left-1/2 -translate-x-1/2 pt-3 transition-all duration-200 z-50",
+                        "absolute top-full left-1/2 -translate-x-1/2 pt-2.5 sm:pt-3 transition-all duration-200 z-50",
                         venuesDropdownOpen
                           ? "opacity-100 visible translate-y-0 pointer-events-auto"
                           : "opacity-0 invisible -translate-y-2 pointer-events-none"
                       )}
                     >
-                      <div className="w-[420px] bg-white/98 backdrop-blur-xl border border-[#E8E8F0] rounded-xl shadow-[0_20px_50px_rgba(0,0,0,0.15)] p-5 text-[#0E0D35]">
+                      <div className="w-[min(92vw,420px)] max-h-[calc(100dvh-5.5rem)] flex flex-col bg-white/98 backdrop-blur-xl border border-[#E8E8F0] rounded-xl shadow-[0_20px_50px_rgba(0,0,0,0.15)] p-3.5 sm:p-5 text-[#0E0D35]">
                         {/* Dropdown Header */}
-                        <div className="flex items-center justify-between pb-3 mb-3 border-b border-[#E8E8F0]">
+                        <div className="flex items-center justify-between pb-2.5 mb-2.5 sm:pb-3 sm:mb-3 border-b border-[#E8E8F0] shrink-0">
                           <span className="text-[10px] uppercase tracking-[0.22em] text-[#AA8B54] font-semibold">
-                            All Venues & Spaces (12)
+                            All Venues & Spaces ({venuesData.length})
                           </span>
                           <Link
                             href="/venues"
@@ -322,7 +322,7 @@ export function Header() {
                         </div>
 
                         {/* List of all venues */}
-                        <div className="space-y-0.5">
+                        <div className="space-y-0.5 flex-1 min-h-0 overflow-y-auto overscroll-contain pr-1.5 venue-dropdown-scroll [@media(min-width:1024px)_and_(min-height:860px)]:overflow-visible">
                           {venuesData.map((venue) => {
                             const isSapphire = venue.slug === "sapphire";
 
@@ -1655,7 +1655,7 @@ export function Header() {
                         </div>
 
                         {/* Bottom Quick Action */}
-                        <div className="mt-4 pt-3 border-t border-[#E8E8F0] flex items-center justify-between text-xs">
+                        <div className="mt-3 pt-2.5 sm:mt-4 sm:pt-3 border-t border-[#E8E8F0] flex items-center justify-between gap-2 text-xs shrink-0">
                           <span className="text-[#77766D] text-[11px] font-light">
                             Hosting a celebration or summit?
                           </span>

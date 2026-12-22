@@ -24,8 +24,8 @@ export default function HomePage() {
       {/* Grand Offerings 3D Coverflow Showcase */}
       <GrandOfferingsSection />
 
-      {/* Section D: Restorative Wellness & Recreation (Pool, Spa, Fitness) */}
-      <WellnessRecreation />
+      {/* Section D: Restorative Wellness & Recreation (Pool, Spa, Fitness) - Disabled */}
+      {/* <WellnessRecreation /> */}
 
       {/* Section F: Regional Connectivity & Himalayan Gateway Destinations */}
       <GatewayDestination />

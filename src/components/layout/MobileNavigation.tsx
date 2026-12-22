@@ -92,7 +92,7 @@ export function MobileNavigation({
         </div>
 
       {/* Nav Links */}
-      <div className="flex-1 overflow-y-auto px-6 py-8 flex flex-col justify-between">
+      <div className="flex-1 overflow-y-auto overscroll-contain venue-dropdown-scroll px-5 sm:px-6 py-6 sm:py-8 flex flex-col justify-between">
         <nav className="space-y-3">
           {headerNavLinks.map((link) => {
             const isVenues = link.href === "/venues";

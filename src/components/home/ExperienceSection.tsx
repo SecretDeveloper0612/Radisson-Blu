@@ -51,35 +51,38 @@ export function ExperienceSection() {
             <Reveal direction="up" delayMs={100} className="h-full">
               <Link
                 href={featured.href}
-                className="group relative flex flex-col justify-between overflow-hidden rounded-2xl border border-[#E8E8F0] bg-neutral-950 min-h-[420px] lg:min-h-[540px] h-full p-6 sm:p-8 shadow-lg hover:shadow-2xl transition-all duration-500"
+                className="group flex flex-col overflow-hidden rounded-2xl border border-[#E8E8F0] bg-white shadow-lg hover:shadow-2xl transition-all duration-500"
               >
-                <Image
-                  src={featured.image}
-                  alt={featured.title}
-                  fill
-                  sizes="(max-width: 1024px) 100vw, 58vw"
-                  className="object-cover transition-transform duration-700 group-hover:scale-105"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/35 to-black/15 pointer-events-none" />
+                <div className="relative w-full min-h-[340px] sm:min-h-[420px] lg:min-h-[500px] overflow-hidden bg-neutral-100">
+                  <Image
+                    src={featured.image}
+                    alt={featured.title}
+                    fill
+                    sizes="100vw"
+                    className="object-cover transition-transform duration-700 group-hover:scale-105"
+                  />
 
-                {/* Top Pill */}
-                <div className="relative z-10 flex items-center justify-between">
-                  <span className="px-3.5 py-1.5 rounded-full bg-black/45 backdrop-blur-md border border-white/15 text-[10px] font-mono tracking-widest text-[#C6A568] uppercase">
-                    {featured.index} &bull; {featured.category}
-                  </span>
-                  <span className="w-10 h-10 rounded-full bg-white/95 text-[#0E0D35] flex items-center justify-center shadow-md transition-transform duration-300 group-hover:bg-[#C6A568] group-hover:scale-110">
-                    <ArrowUpRight className="w-4 h-4" />
-                  </span>
+                  {/* Top Pill */}
+                  <div className="relative z-10 p-5 sm:p-7 flex items-center justify-between">
+                    <span className="px-3.5 py-1.5 rounded-full bg-white/90 backdrop-blur-md border border-[#E8E8F0] text-[10px] font-mono font-semibold tracking-widest text-[#AA8B54] uppercase shadow-sm">
+                      {featured.index} &bull; {featured.category}
+                    </span>
+                    <span className="w-10 h-10 rounded-full bg-white/95 text-[#0E0D35] flex items-center justify-center shadow-md transition-transform duration-300 group-hover:bg-[#C6A568] group-hover:scale-110">
+                      <ArrowUpRight className="w-4 h-4" />
+                    </span>
+                  </div>
                 </div>
 
-                {/* Bottom Content */}
-                <div className="relative z-10 space-y-2.5 max-w-xl">
-                  <h3 className="font-serif text-3xl sm:text-4xl font-normal text-white group-hover:text-[#C6A568] transition-colors">
-                    {featured.title}
-                  </h3>
-                  <p className="text-xs sm:text-sm text-white/80 font-light leading-relaxed">
-                    {featured.description}
-                  </p>
+                {/* Clean Text Bar Below Image (no overlay on photo) */}
+                <div className="p-6 sm:p-8 bg-white border-t border-[#E8E8F0]">
+                  <div className="space-y-1.5 max-w-2xl">
+                    <h3 className="font-serif text-2xl sm:text-3xl lg:text-4xl font-normal text-[#0E0D35] group-hover:text-[#AA8B54] transition-colors">
+                      {featured.title}
+                    </h3>
+                    <p className="text-xs sm:text-sm text-[#5A5A68] font-light leading-relaxed">
+                      {featured.description}
+                    </p>
+                  </div>
                 </div>
               </Link>
             </Reveal>
